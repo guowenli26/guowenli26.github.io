@@ -2,7 +2,7 @@
 %“Œ‹ ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/F1 2 0 R /F2+0 59 0 R /F3+0 63 0 R /F4+0 67 0 R /F5+0 71 0 R
+/F1 2 0 R /F2+0 60 0 R /F3+0 64 0 R /F4+0 68 0 R /F5+0 72 0 R
 >>
 endobj
 2 0 obj
@@ -55,56 +55,56 @@ endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/pdf/2610.12976)
->> /Border [ 0 0 0 ] /Rect [ 42 352.6898 59.0192 362.2578 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.iclr.cc/paper_files/paper/2026/file/ad15848baa3932c0d2deabf0e11d1dcd-Paper-Conference.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 42 353.6898 59.0192 363.2578 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/abs/2610.12976)
->> /Border [ 0 0 0 ] /Rect [ 127 365.6898 524.7194 377.7088 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad15848baa3932c0d2deabf0e11d1dcd-Abstract-Conference.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 366.6898 550.9086 378.7088 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.iclr.cc/paper_files/paper/2026/file/ad15848baa3932c0d2deabf0e11d1dcd-Paper-Conference.pdf)
->> /Border [ 0 0 0 ] /Rect [ 42 291.4898 59.0192 301.0578 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad15848baa3932c0d2deabf0e11d1dcd-Abstract-Conference.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 352.0898 220.0311 364.1088 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad15848baa3932c0d2deabf0e11d1dcd-Abstract-Conference.html)
->> /Border [ 0 0 0 ] /Rect [ 127 304.4898 550.9086 316.5088 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/2610.12976)
+>> /Border [ 0 0 0 ] /Rect [ 42 246.8898 59.0192 256.4578 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad15848baa3932c0d2deabf0e11d1dcd-Abstract-Conference.html)
->> /Border [ 0 0 0 ] /Rect [ 127 289.8898 220.0311 301.9088 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2610.12976)
+>> /Border [ 0 0 0 ] /Rect [ 127 259.8898 524.7194 271.9088 ] /Subtype /Link /Type /Annot
 >>
 endobj
 14 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/zhangminglang42/TianQuan)
->> /Border [ 0 0 0 ] /Rect [ 476.6706 178.8898 553.2756 189.4898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 476.6706 162.8898 553.2756 173.4898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 15 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/zhangminglang42/UniPDiff)
->> /Border [ 0 0 0 ] /Rect [ 492.6106 115.8898 553.2756 126.4898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 492.6106 104.8898 553.2756 115.4898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 16 0 obj
 <<
 /Annots [ 3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 
-  13 0 R 14 0 R 15 0 R ] /Contents 75 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 74 0 R /Resources <<
+  13 0 R 14 0 R 15 0 R ] /Contents 76 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 75 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -115,275 +115,282 @@ endobj
 17 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/pdf/2611.35005)
->> /Border [ 0 0 0 ] /Rect [ 42 733.8898 59.0192 743.4578 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/2603.15260)
+>> /Border [ 0 0 0 ] /Rect [ 42 732.8898 59.0192 742.4578 ] /Subtype /Link /Type /Annot
 >>
 endobj
 18 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/abs/2611.35005)
->> /Border [ 0 0 0 ] /Rect [ 127 746.8898 544.7304 758.2208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2603.15260)
+>> /Border [ 0 0 0 ] /Rect [ 127 758.8898 450.5498 769.8166 ] /Subtype /Link /Type /Annot
 >>
 endobj
 19 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/abs/2611.35005)
->> /Border [ 0 0 0 ] /Rect [ 127 733.6398 209.9971 744.9708 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://openreview.net/pdf?id=mCiMdbopCG)
+>> /Border [ 0 0 0 ] /Rect [ 42 687.8898 59.0192 697.4578 ] /Subtype /Link /Type /Annot
 >>
 endobj
 20 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/pdf/2611.22281)
->> /Border [ 0 0 0 ] /Rect [ 42 673.0398 59.0192 682.6078 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://openreview.net/forum?id=mCiMdbopCG)
+>> /Border [ 0 0 0 ] /Rect [ 127 713.8898 497.1923 724.8166 ] /Subtype /Link /Type /Annot
 >>
 endobj
 21 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/abs/2611.22281)
->> /Border [ 0 0 0 ] /Rect [ 127 686.0398 547.2042 697.3708 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.iclr.cc/paper_files/paper/2026/file/4e6219cc3913fd508dbd7f3f6d90cd4e-Paper-Conference.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 42 655.8898 59.0192 665.4578 ] /Subtype /Link /Type /Annot
 >>
 endobj
 22 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/abs/2611.22281)
->> /Border [ 0 0 0 ] /Rect [ 127 672.7898 195.572 684.1208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/ShileiCao/WeatherPEFT)
+>> /Border [ 0 0 0 ] /Rect [ 66 655.8898 86.6228 665.4578 ] /Subtype /Link /Type /Annot
 >>
 endobj
 23 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://raw.githubusercontent.com/mlresearch/v306/main/assets/liang26ab/liang26ab.pdf)
->> /Border [ 0 0 0 ] /Rect [ 42 612.1898 59.0192 621.7578 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.iclr.cc/paper_files/paper/2026/hash/4e6219cc3913fd508dbd7f3f6d90cd4e-Abstract-Conference.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 668.8898 498.8946 679.8166 ] /Subtype /Link /Type /Annot
 >>
 endobj
 24 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.mlr.press/v306/liang26ab.html)
->> /Border [ 0 0 0 ] /Rect [ 127 625.1898 511.817 636.5208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://raw.githubusercontent.com/mlresearch/v306/main/assets/liang26ab/liang26ab.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 42 613.0398 59.0192 622.6078 ] /Subtype /Link /Type /Annot
 >>
 endobj
 25 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://proceedings.mlr.press/v306/liang26ab.html)
->> /Border [ 0 0 0 ] /Rect [ 127 611.9398 238.245 623.2708 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 127 626.0398 544.2345 636.9666 ] /Subtype /Link /Type /Annot
 >>
 endobj
 26 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_CrossEarth-Gate_Fisher-Guided_Adaptive_Tuning_Engine_for_Efficient_Adaptation_of_Cross-Domain_CVPR_2026_paper.pdf)
->> /Border [ 0 0 0 ] /Rect [ 42 551.3398 59.0192 560.9078 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.mlr.press/v306/liang26ab.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 614.6848 184.3391 625.6116 ] /Subtype /Link /Type /Annot
 >>
 endobj
 27 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://openaccess.thecvf.com/content/CVPR2026/html/Cao_CrossEarth-Gate_Fisher-Guided_Adaptive_Tuning_Engine_for_Efficient_Adaptation_of_Cross-Domain_CVPR_2026_paper.html)
->> /Border [ 0 0 0 ] /Rect [ 127 564.3398 528.6073 575.6708 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_CrossEarth-Gate_Fisher-Guided_Adaptive_Tuning_Engine_for_Efficient_Adaptation_of_Cross-Domain_CVPR_2026_paper.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 42 558.8348 59.0192 568.4028 ] /Subtype /Link /Type /Annot
 >>
 endobj
 28 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://openaccess.thecvf.com/content/CVPR2026/html/Cao_CrossEarth-Gate_Fisher-Guided_Adaptive_Tuning_Engine_for_Efficient_Adaptation_of_Cross-Domain_CVPR_2026_paper.html)
->> /Border [ 0 0 0 ] /Rect [ 127 551.0898 392.9064 562.4208 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 127 571.8348 511.2105 582.7616 ] /Subtype /Link /Type /Annot
 >>
 endobj
 29 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.iclr.cc/paper_files/paper/2026/file/4e6219cc3913fd508dbd7f3f6d90cd4e-Paper-Conference.pdf)
->> /Border [ 0 0 0 ] /Rect [ 42 490.4898 59.0192 500.0578 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://openaccess.thecvf.com/content/CVPR2026/html/Cao_CrossEarth-Gate_Fisher-Guided_Adaptive_Tuning_Engine_for_Efficient_Adaptation_of_Cross-Domain_CVPR_2026_paper.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 560.4798 381.3879 571.4066 ] /Subtype /Link /Type /Annot
 >>
 endobj
 30 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/ShileiCao/WeatherPEFT)
->> /Border [ 0 0 0 ] /Rect [ 66 490.4898 86.6228 500.0578 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://rssysu.github.io/assets/paper/egca.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 42 504.6298 59.0192 514.1978 ] /Subtype /Link /Type /Annot
 >>
 endobj
 31 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.iclr.cc/paper_files/paper/2026/hash/4e6219cc3913fd508dbd7f3f6d90cd4e-Abstract-Conference.html)
->> /Border [ 0 0 0 ] /Rect [ 127 503.4898 515.7338 514.8208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://doi.org/10.1109/TNNLS.2025.3603224)
+>> /Border [ 0 0 0 ] /Rect [ 127 517.6298 502.9584 528.5566 ] /Subtype /Link /Type /Annot
 >>
 endobj
 32 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/pdf/2603.15260)
->> /Border [ 0 0 0 ] /Rect [ 42 442.8898 59.0192 452.4578 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://doi.org/10.1109/TNNLS.2025.3603224)
+>> /Border [ 0 0 0 ] /Rect [ 127 506.2748 179.6733 517.2016 ] /Subtype /Link /Type /Annot
 >>
 endobj
 33 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/abs/2603.15260)
->> /Border [ 0 0 0 ] /Rect [ 127 455.8898 465.1999 467.2208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/file/dabdd0930e28cbda8da623129f6971b8-Paper-Datasets_and_Benchmarks_Track.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 42 461.7748 59.0192 471.3428 ] /Subtype /Link /Type /Annot
 >>
 endobj
 34 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://rssysu.github.io/assets/paper/egca.pdf)
->> /Border [ 0 0 0 ] /Rect [ 42 395.2898 59.0192 404.8578 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/SauryChen/SeasonBench-EA)
+>> /Border [ 0 0 0 ] /Rect [ 66 461.7748 86.6228 471.3428 ] /Subtype /Link /Type /Annot
 >>
 endobj
 35 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1109/TNNLS.2025.3603224)
->> /Border [ 0 0 0 ] /Rect [ 127 408.2898 519.9816 419.6208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/dabdd0930e28cbda8da623129f6971b8-Abstract-Datasets_and_Benchmarks_Track.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 474.7748 547.2551 485.7016 ] /Subtype /Link /Type /Annot
 >>
 endobj
 36 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1109/TNNLS.2025.3603224)
->> /Border [ 0 0 0 ] /Rect [ 127 395.0398 182.0583 406.3708 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/dabdd0930e28cbda8da623129f6971b8-Abstract-Datasets_and_Benchmarks_Track.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 463.4198 256.7604 474.3466 ] /Subtype /Link /Type /Annot
 >>
 endobj
 37 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/file/dabdd0930e28cbda8da623129f6971b8-Paper-Datasets_and_Benchmarks_Track.pdf)
->> /Border [ 0 0 0 ] /Rect [ 42 346.6398 59.0192 356.2078 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/file/db7c4a8a0c1bf8b405f21c783bbf9eae-Paper-Conference.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 42 407.5698 59.0192 417.1378 ] /Subtype /Link /Type /Annot
 >>
 endobj
 38 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/SauryChen/SeasonBench-EA)
->> /Border [ 0 0 0 ] /Rect [ 66 346.6398 86.6228 356.2078 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/db7c4a8a0c1bf8b405f21c783bbf9eae-Abstract-Conference.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 420.5698 537.7885 431.4966 ] /Subtype /Link /Type /Annot
 >>
 endobj
 39 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/dabdd0930e28cbda8da623129f6971b8-Abstract-Datasets_and_Benchmarks_Track.html)
->> /Border [ 0 0 0 ] /Rect [ 127 359.6398 533.007 370.9708 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/db7c4a8a0c1bf8b405f21c783bbf9eae-Abstract-Conference.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 409.2148 240.2821 420.1416 ] /Subtype /Link /Type /Annot
 >>
 endobj
 40 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/dabdd0930e28cbda8da623129f6971b8-Abstract-Datasets_and_Benchmarks_Track.html)
->> /Border [ 0 0 0 ] /Rect [ 127 346.3898 295.9128 357.7208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/file/d18d944ad8c7e8f9c80dc1a8754f00d6-Paper-Conference.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 42 364.7148 59.0192 374.2828 ] /Subtype /Link /Type /Annot
 >>
 endobj
 41 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/file/db7c4a8a0c1bf8b405f21c783bbf9eae-Paper-Conference.pdf)
->> /Border [ 0 0 0 ] /Rect [ 42 285.7898 59.0192 295.3578 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/d18d944ad8c7e8f9c80dc1a8754f00d6-Abstract-Conference.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 377.7148 547.0008 388.6416 ] /Subtype /Link /Type /Annot
 >>
 endobj
 42 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/db7c4a8a0c1bf8b405f21c783bbf9eae-Abstract-Conference.html)
->> /Border [ 0 0 0 ] /Rect [ 127 298.7898 479.5599 310.1208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/d18d944ad8c7e8f9c80dc1a8754f00d6-Abstract-Conference.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 366.3598 256.2933 377.2866 ] /Subtype /Link /Type /Annot
 >>
 endobj
 43 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/db7c4a8a0c1bf8b405f21c783bbf9eae-Abstract-Conference.html)
->> /Border [ 0 0 0 ] /Rect [ 127 285.5398 322.2403 296.8708 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://openaccess.thecvf.com/content/CVPR2025/papers/Lai_ADU_Adaptive_Detection_of_Unknown_Categories_in_Black-Box_Domain_Adaptation_CVPR_2025_paper.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 42 321.8598 59.0192 331.4278 ] /Subtype /Link /Type /Annot
 >>
 endobj
 44 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/file/d18d944ad8c7e8f9c80dc1a8754f00d6-Paper-Conference.pdf)
->> /Border [ 0 0 0 ] /Rect [ 42 224.9398 59.0192 234.5078 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://openaccess.thecvf.com/content/CVPR2025/html/Lai_ADU_Adaptive_Detection_of_Unknown_Categories_in_Black-Box_Domain_Adaptation_CVPR_2025_paper.html)
+>> /Border [ 0 0 0 ] /Rect [ 127 334.8598 510.048 345.7866 ] /Subtype /Link /Type /Annot
 >>
 endobj
 45 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/d18d944ad8c7e8f9c80dc1a8754f00d6-Abstract-Conference.html)
->> /Border [ 0 0 0 ] /Rect [ 127 237.9398 535.1716 249.2708 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://rssysu.github.io/assets/paper/qsi.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 42 282.3598 59.0192 291.9278 ] /Subtype /Link /Type /Annot
 >>
 endobj
 46 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://proceedings.neurips.cc/paper_files/paper/2025/hash/d18d944ad8c7e8f9c80dc1a8754f00d6-Abstract-Conference.html)
->> /Border [ 0 0 0 ] /Rect [ 127 224.6898 292.9941 236.0208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://doi.org/10.1145/3746027.3755053)
+>> /Border [ 0 0 0 ] /Rect [ 127 295.3598 549.7618 306.2866 ] /Subtype /Link /Type /Annot
 >>
 endobj
 47 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://rssysu.github.io/assets/paper/qsi.pdf)
->> /Border [ 0 0 0 ] /Rect [ 42 176.2898 59.0192 185.8578 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://ojs.aaai.org/index.php/AAAI/article/download/34053/36208)
+>> /Border [ 0 0 0 ] /Rect [ 42 242.8598 59.0192 252.4278 ] /Subtype /Link /Type /Annot
 >>
 endobj
 48 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1145/3746027.3755053)
->> /Border [ 0 0 0 ] /Rect [ 127 189.2898 511.7518 200.6208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://ojs.aaai.org/index.php/AAAI/article/view/34053)
+>> /Border [ 0 0 0 ] /Rect [ 127 255.8598 483.3921 266.7866 ] /Subtype /Link /Type /Annot
 >>
 endobj
 49 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1145/3746027.3755053)
->> /Border [ 0 0 0 ] /Rect [ 127 176.0398 182.0583 187.3708 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://ojs.aaai.org/index.php/AAAI/article/view/34053)
+>> /Border [ 0 0 0 ] /Rect [ 127 244.5048 195.7416 255.4316 ] /Subtype /Link /Type /Annot
 >>
 endobj
 50 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://openaccess.thecvf.com/content/CVPR2025/papers/Lai_ADU_Adaptive_Detection_of_Unknown_Categories_in_Black-Box_Domain_Adaptation_CVPR_2025_paper.pdf)
->> /Border [ 0 0 0 ] /Rect [ 42 127.6398 59.0192 137.2078 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/2611.35005)
+>> /Border [ 0 0 0 ] /Rect [ 42 171.0048 59.0192 180.5728 ] /Subtype /Link /Type /Annot
 >>
 endobj
 51 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://openaccess.thecvf.com/content/CVPR2025/html/Lai_ADU_Adaptive_Detection_of_Unknown_Categories_in_Black-Box_Domain_Adaptation_CVPR_2025_paper.html)
->> /Border [ 0 0 0 ] /Rect [ 127 140.6398 527.3921 151.9708 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2611.35005)
+>> /Border [ 0 0 0 ] /Rect [ 127 184.0048 526.6352 194.9316 ] /Subtype /Link /Type /Annot
 >>
 endobj
 52 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ojs.aaai.org/index.php/AAAI/article/download/34053/36208)
->> /Border [ 0 0 0 ] /Rect [ 42 92.23976 59.0192 101.8078 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2611.35005)
+>> /Border [ 0 0 0 ] /Rect [ 127 172.6498 206.4018 183.5766 ] /Subtype /Link /Type /Annot
 >>
 endobj
 53 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ojs.aaai.org/index.php/AAAI/article/view/34053)
->> /Border [ 0 0 0 ] /Rect [ 127 105.2398 499.5293 116.5708 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/2611.22281)
+>> /Border [ 0 0 0 ] /Rect [ 42 116.7998 59.0192 126.3678 ] /Subtype /Link /Type /Annot
 >>
 endobj
 54 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ojs.aaai.org/index.php/AAAI/article/view/34053)
->> /Border [ 0 0 0 ] /Rect [ 127 91.98976 198.8541 103.3208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2611.22281)
+>> /Border [ 0 0 0 ] /Rect [ 127 129.7998 546.4714 140.7266 ] /Subtype /Link /Type /Annot
 >>
 endobj
 55 0 obj
 <<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2611.22281)
+>> /Border [ 0 0 0 ] /Rect [ 127 118.4448 175.1321 129.3716 ] /Subtype /Link /Type /Annot
+>>
+endobj
+56 0 obj
+<<
 /Annots [ 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 
   27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 
   37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 
-  47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R ] /Contents 76 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 74 0 R /Resources <<
+  47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R ] /Contents 77 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 75 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -391,14 +398,14 @@ endobj
 >> /Type /Page
 >>
 endobj
-56 0 obj
+57 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 671
 >>
 stream
 xœmÕËjÛP…á¹ŸBÃ–Rìã}KÁri ĞM_À‘åÔ4–…ìòöİËË¤‡¶{ÿB:è›íéõİÍ]¿=6Óoã¾½ïÍfÛ¯Çî°Û®yè·ı¤Ì›õ¶=ïNÿín5L¦yøşåpìvwıf?Y,šé÷|x8/Í›ËÓõîÓê¸õ´j½L¿ënÜöÿzÿ<Oİ®ëÍl²\6ën“Ÿø¼¾¬v]3ıçÈŸ~¼]3?İ*Ûıº;«¶Wıc7YÌfËf·ËI×¯ÿzVæ<ó°i®Æó»³¼–Ù¥êyÕRµVmU{ÕQõEÕª¾¬úªêëªoªşXõíŸ.•¿TşRùKå/•¿TşRùKå/•¿TşRùKå/•¿TşRùKåŸÓ??5ı9²éÏ‘MlúsdÓŸ#›şÙôçÈ¦?G6ı9²éÏ‘MlúsdÓŸ#›şÙôç˜,„~_èø…~_èø…~_èø…~_èø…~_èø…~_èø…~_èø…~_èø•~…_éWø•~…_éWø•~…_éWø•~…_éWø•~…_éWø•~…_éWø•~…_éWø•~…_éWø~ƒßè7ø~ƒßè7ø~ƒßè7ø~ƒßè7ø~ƒßè7ø~ƒßè7ø~ƒßè7ø~ƒßè7ø~‡ßéwø~‡ßéwø~‡ßéwø~‡ßéwø~‡ßéwø~‡ßéwø~‡ßéwø~‡ßéwøƒş€?èøƒş€?èøƒş€?èøƒş€?èøƒş€?èøƒş€?èøƒş€?èøƒş€?è?oˆó&À®À{İAíó8æz:-ÃÓâÁÊÙöİë¾öNá÷[/ñendstream
 endobj
-57 0 obj
+58 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 15398 /Length1 27640
 >>
@@ -455,16 +462,16 @@ jq'¹£˜Cw{XøW3èôÉt d9kkŠÒùÏ”/¦QùİHÖzÖöÈ¯‰oÎ|Ûê¢QŸW¾Ë×`­í­ =P]%·Šo*ñ„“ğë9¸
 ©	õ=úÇŞÖ³[«zşBªµÿ†C~í3[²ã¯Ò×Ÿ”Öµx­g9E­CÒ>+¯‡[cç'ÏÇõAE›Vü›¶c}€„ÑŸ#¯òÇÉ~áâ„O­fÉˆ_%iúÙÏm$cğÉóé€gkéÏÉ÷[²=¼tş]¸× ŸSğ€ÏRøhà“V¯ÇáÓŸƒ\Ù8?	Ÿğy›?ØÛïz‰p¢D‰µàËüˆ.ƒÏ$\ß×ï’cÜõä~şbïƒûrL»Á}M$…å¶ì1¡‡X„'‰SüÙ}İb€>âÒóïgIÌc’o8ÿ6ûàıyÌøŞwş-¡ŒÀõ1şG`ÜB2Bä¸×nèîs]d×vş%ázv~Ró<¼ëöÉ§”#ßí7à©®wãÄ ™quúg'ïµÀçø NÆ ıoáí OrÏğ…âñËâÛ«æ~Í{Ú˜vD{Jû”®Fw·¾FÿºaÌğq¿ñ;¦½¦?˜w˜ná,Í–IË9«d}ÈVk{În·ï²+Ç[Î!ç]‚ëA7qïu¿æYéù­÷ZïëÕ}Õ÷úÜ¾;}ïù;ü×úŸôP3Ts¨æñÀUÁ|ğlè^©VúQmmí3‘šÈÙèŞè×ë¶ÕıWlc}Cı5|½q(ÎÅŒ¿—8•$ÉcÉ³©ÉÔMé`z/ã¬ir’hÉüª:RKR¤îİ­ùÛ=d »° BĞ·9©A=G[å¿ÔsXÈ»ê9xyP=*`D¸?ªkà~N=·4}v“ÃğstµØD®$ÛÉ!²®Ãy>{È^8€»—ÂóUd„,‡Ÿix~ Æ; O§¡Íåd=Ù	0€ì'iV-¤ŞÑWàé•Ğaö“Œè ´Ü÷vÃÓğ¾pÿJ8;Ûáê0¹Z…š†';àGà-Ó säóqh»îâq;Œ]*IªŞÏ°¿0ÔBÆşRèŸZzãj6ÿK^$XéÛIc©—f˜q±?‰lXé‚qJsF*]0V‰…ãa6ïq†ÄÉUBì"öğÍ+¡‡}pVEi´µ€SìÃĞ~Ö[aoÆ~$Ö3¶ZC– ¤Sp[Ù÷Ü’pgaê¥Yä
 şÿşM«ÿ}[<º]*ĞÈTà#ÎaI*4LíÂ?Sşk).2ô´ŞÀs‰§VümsÃï‰§„ÍğøÜ¸ù PßÀendstream
 endobj
-58 0 obj
+59 0 obj
 <<
-/Ascent 805 /CapHeight 728.5 /Descent -195 /Flags 262148 /FontBBox [ -83 -178.5 1167 952 ] /FontFile2 57 0 R 
+/Ascent 805 /CapHeight 728.5 /Descent -195 /Flags 262148 /FontBBox [ -83 -178.5 1167 952 ] /FontFile2 58 0 R 
   /FontName /AAAAAA+Lato-Black /ItalicAngle 0 /MissingWidth 561.5 /StemV 241 /Type /FontDescriptor
 >>
 endobj
-59 0 obj
+60 0 obj
 <<
-/BaseFont /AAAAAA+Lato-Black /FirstChar 0 /FontDescriptor 58 0 R /LastChar 127 /Name /F2+0 /Subtype /TrueType 
-  /ToUnicode 56 0 R /Type /Font /Widths [ 0 0 0 0 0 0 0 0 0 0 
+/BaseFont /AAAAAA+Lato-Black /FirstChar 0 /FontDescriptor 59 0 R /LastChar 127 /Name /F2+0 /Subtype /TrueType 
+  /ToUnicode 57 0 R /Type /Font /Widths [ 0 0 0 0 0 0 0 0 0 0 
   0 0 0 0 0 0 0 0 0 0 
   0 0 0 0 0 0 0 0 0 0 
   0 0 193 376 445 580 580 818 723 245 
@@ -479,7 +486,7 @@ endobj
   573 553 477 300 300 300 580 561.5 ]
 >>
 endobj
-60 0 obj
+61 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 690
 >>
@@ -487,7 +494,7 @@ stream
 xœuÕİjQ†áó¹Š9léÙ³şR!Íä m©í˜q›
 qFs»ïşü$Ù”VĞõª{ğ•5»¾¿¹¶Çvö}Ú÷Ë|l7Ûa=åÃşeêsû˜Ÿ¶C“ºv½íçg§Ç~·›Y¹xùz8æİı°Ù7óy;ûQŞ<§×öÃÕéöéjÚ®Û~¿ÎËÍìÛ´ÎÓvxúÿ‰åË8>ç]íE³X´ë¼)õ°¿®v¹ıó²÷C?_ÇÜv§ç‰bœ8Œ«>O«á)7ó‹‹E;»E“‡õ_ï¥î’×<núß«é|ö¢Ü¥Si½Ew¥ÍïnĞ‚×í2ĞZ·ª½ê¨ú²êÏU_Uı¥êëªoª¾­úî½SåO©ê®j©ºò§ÊŸ*ªü©ò§ÊŸ*ªü©ò§ÊŸ*ªüıİ©é/£4ıe”¦¿ŒÒô—Qšş2JÓ_Fiú;|_ıe”¦¿ŒÒô—Qšş2JÓ_Fiú;ü:ú;ü6:úËhæB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJÿé¿©ô+üF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üAÀôüAÀôüAÀôüAÀôüAÀôüAÀôüAÀôüAÀôŸ7Äy`W`ç½í¡şešÊŠ:-ÆÓâÁÊÙùmwûWáşbø£ˆendstream
 endobj
-61 0 obj
+62 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 28927 /Length1 44472
 >>
@@ -602,16 +609,16 @@ f‡Ë”JÔqB†ãÎbÀf ĞØ~‹{øÀ$Pš€v™ò¥B¯ê6!Œ‡zm+¤6Y}ÙdõeS}Ù­.JS d¾’%éµ*]É²Ğ
 ›ÚÅ·uÎ«'úF}—¾­ÛËæ×RøÔì.qëÂ…»ªgÕÕ“äÂ`NWÓ,ˆnÎYØUIÌœ…Œ¾½2¥ FáÀ¿hP¦ûı;T:¢¶kTmc×èÚ†iƒ…ùĞ¼ÿbƒKBEÑhÌLGuH‰uv"Ò)Síü¥ÈË±~5M’šú#N×Ó£7,Å5‰‚"ãæ#XRHØIG’OÈkâºnƒ‡è%H£¨UnÔ*QMJL¨¦lI‰#Mfì=‚•\¶3Û”ñ¥¿–i1«àšúìğu¤Z 7¥-Q‹å7Â¢ÅVz¡E‹,šoQİ¢yjÁ!>ÈûZìUG'ÊÇŞnP´XR4“h<ÙNŸ(f?Ã¶Ò'6Ğâšúgq|»& ìJËÚ%²%¥G=˜äÁxSeÔF’mÊåæYr~#8ÄR%,;ãeå†Éèù†e£q_ÀèW÷Éç]Ä$ô"²ì¾x “JÌ{Ù.ì! ‡å’Âç“2¦Ck:Jc±Ø?pëŸåGÒ¯ÉqÄkê{ÔKUy¾†³ã¹ùRŸÙñ`™É$pš¾ù($î¢óˆ, ;lg6œ:¸Ì©X9ÑfN¹=!&-Ë´İ€y,ïª©?Û”7aÊ8˜(–?ØgùƒdybÅÓ³ÓÇ³e<1LÚş`bÔh“š}qĞê‹Î ŸÆ±O.¡ÄÒNâL8à
 ¦X•Ù`bru0€ÉÌ¶RRÓL/¢fUÅËÍ.«¢í¹É¤f^à4zb4¬b}cì•è³DÃ¶¬ÅÌÑGIÜ´“5Àå<Ô?”¢Asò`Ñ ”(“†ªÂ£±#êaõPms·úXmKã4IºÕxmKWh{cW¨¡[MNC•LNAŞ-ÜîÂiCg¡!£bM!¦/GıçPÔšÙ¬Ù”É(%r9ÁÄXP61FÊˆ»Ä]TaYíUT7t¤â ³LCİÑàGÖ†[	R¼Ó´éÀuiXª;vD|)NSU”† Ò-ş4`ñEá4&­ë7;3;‘TgV7YŞ³j¶ìÑoqjvT*mõ½¥FÉFîE2ˆ%6dÙ`}†çfC;a4ˆõ¥K£ÇäDçëÊìªÀ*ŠäÎhŸåe]ı1IÙiy­›;kì\¹Îv+Dä§ˆT!â¢HÓÜ.­P.ÈH¯?dãS%±©‡ N65›b,İ{h:k?Ä¦_Ü-©eİâhm—3Øå@6gáT6eJfĞ;™¯+Ÿ˜isuÙšT8u!cìÿŸcäendstream
 endobj
-62 0 obj
+63 0 obj
 <<
-/Ascent 728.0273 /CapHeight 728.0273 /Descent -209.9609 /Flags 4 /FontBBox [ -1011.23 -329.5898 2260.254 1078.125 ] /FontFile2 61 0 R 
+/Ascent 728.0273 /CapHeight 728.0273 /Descent -209.9609 /Flags 4 /FontBBox [ -1011.23 -329.5898 2260.254 1078.125 ] /FontFile2 62 0 R 
   /FontName /AAAAAA+ArialUnicodeMS /ItalicAngle 0 /MissingWidth 1000 /StemV 87 /Type /FontDescriptor
 >>
 endobj
-63 0 obj
+64 0 obj
 <<
-/BaseFont /AAAAAA+ArialUnicodeMS /FirstChar 0 /FontDescriptor 62 0 R /LastChar 127 /Name /F3+0 /Subtype /TrueType 
-  /ToUnicode 60 0 R /Type /Font /Widths [ 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 
+/BaseFont /AAAAAA+ArialUnicodeMS /FirstChar 0 /FontDescriptor 63 0 R /LastChar 127 /Name /F3+0 /Subtype /TrueType 
+  /ToUnicode 61 0 R /Type /Font /Widths [ 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 
   1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 
   1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 
   1000 1000 277.832 277.832 354.9805 556.1523 556.1523 889.1602 666.9922 190.918 
@@ -626,7 +633,7 @@ endobj
   500 500 500 333.9844 259.7656 333.9844 583.9844 1000 ]
 >>
 endobj
-64 0 obj
+65 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 669
 >>
@@ -641,7 +648,7 @@ xœmÕÛjQÆñ{Ÿb.[JÑí:¥ Bz¢é˜qL…8£¹ÈÛw}~’lBtı‡íÆßİš^ßİÜõÛc3ı5îÛûîØl¶ızìûç±í
 ¿Ò¯ğ+ı
 ¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ıĞğıĞğıĞğıĞğıĞğıĞğıĞğıĞğıçqŞØXr¯+¨}ÇÜN§MxZ<X9Û¾{]–Ã~À-|ş}2œİendstream
 endobj
-65 0 obj
+66 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 15545 /Length1 29576
 >>
@@ -706,16 +713,16 @@ JÌQyL:³DLKFqêq¤æ¢”J¾«‹ÎôMN4°=ëiˆ.UQ[©£?%—½ôé4úU°N[‰éêË÷KÍÍz“>¹òÄšz­É¬
 Œ~ÅvÃKNÚIñÈõ†4Ô×Êj#Ñ"Ã²™ÄügSÇ?T,Ø5§~tE¿XôÌ›3kÁ¡¡joĞ›†a÷½Ü.×­5¶ır©~N†÷Å/®ÙEïH™X”ûŠúÕ€ÕĞ¿f&Ç¸©Îæ–#¤IL,š˜«~‡–Tü3Êõ‘¿c ×Bëÿı3Û®ã¡2¸z…>ÔÎß2ø·è:fm…k>+¢~È[‰„˜—ÑÜç²ÂÄ;–†ë[p-ƒk.\v\#p-„ëZÆŒv“OÀu®×Ù¹(*lGİüMHàèv¾uğ¯¢Û¹+áZï§áıt;³=ÆnE1~º›+A·«z Ò…NÔÍı	İMî¼òjP„;œ|]erêJ¤ãÂå›ø+÷
 ê€~ìeõ&ıú²Vèûá‰	ÎsûĞì÷Q'ÜÛ¹JÔÉ<ıĞ"‘Û‚zµqO¼À-B7ÂóÂè(I‡«»î€ÃÖ £ĞÆ8+ w£\„RqMÈ	Ï*öïP7Ôëƒë%¸æBıëù}ğ_‹Ïüˆ½–û.ÿ¬€„:a³ğ*¦:ªú¦šS§ÕßÑ85?(¹S[¢ınP—Õï1ègËŒ‡ß1¾Rúk3gŞg)µ<c-·Şn}Çö±7ÙÿŞ1à¸İévîw¾ïsåÜÇ=ÏMw¼ŞøR¾|öÇıËı÷øÿ0:Äd0|7ô‹ğı‘òèªèŸc«Ê¸²Óeo•ß_‘ªøûøÙÄ3Éc••ÿº6õJÕXÕ/ªëªo­‰Õ,©y#İ@9k]×ZòµTB•¨Ò®^§Ñ£©ÑF‚Ìi€Û¬XŸÉVnN~fàùCù™EÑƒò3úå—åg >ùY€ô:ùÙ€ˆÊ¸íƒ»Pª‚{Ñz´m÷}ğœ‚kÚ÷º	òAIığoòwB{»à÷64†–£ A w¢HD5€Sƒª¡†Vx[¹{ƒÀì@	hÁÚi›!w'Ô¶Ò÷ÂÓç b=¼)5ˆùö¡+e¼Q€ˆÏ¡Ëáy/:²ú ”¶RÉ}=ôEœ¡’š¦°&Ÿ¦@uÓV\Iû¾‰ÒDDåPRE§z«`‹ÀWÂï©m'µJœÖ.]÷}´×K(MEöS(KhGj^%l‡TxBia(JÊßBé³ƒâ¬ÏÑšI9"-™`-Esù‹dÊ—=¹„$¤Ì<v)êº‚Ÿ‰cäoLNÿyR¼·^Ìâp˜eÃ»²Ö^QÌ–l$Ì®ğ×Ë²L¸ç1M	Ë$Ó–’ß&;üz”+z—ô@Ç$Ğÿ‰Lendstream
 endobj
-66 0 obj
+67 0 obj
 <<
-/Ascent 805 /CapHeight 723 /Descent -195 /Flags 262148 /FontBBox [ -88.5 -180.5 1143 937 ] /FontFile2 65 0 R 
+/Ascent 805 /CapHeight 723 /Descent -195 /Flags 262148 /FontBBox [ -88.5 -180.5 1143 937 ] /FontFile2 66 0 R 
   /FontName /AAAAAA+Lato-Bold /ItalicAngle 0 /MissingWidth 547 /StemV 165 /Type /FontDescriptor
 >>
 endobj
-67 0 obj
+68 0 obj
 <<
-/BaseFont /AAAAAA+Lato-Bold /FirstChar 0 /FontDescriptor 66 0 R /LastChar 127 /Name /F4+0 /Subtype /TrueType 
-  /ToUnicode 64 0 R /Type /Font /Widths [ 0 0 0 0 0 0 0 0 0 0 
+/BaseFont /AAAAAA+Lato-Bold /FirstChar 0 /FontDescriptor 67 0 R /LastChar 127 /Name /F4+0 /Subtype /TrueType 
+  /ToUnicode 65 0 R /Type /Font /Widths [ 0 0 0 0 0 0 0 0 0 0 
   0 0 0 0 0 0 0 0 0 0 
   0 0 0 0 0 0 0 0 0 0 
   0 0 193 360.5 422 580 580 803 714 238 
@@ -730,7 +737,7 @@ endobj
   540 533.5 469.5 300 300 300 580 547 ]
 >>
 endobj
-68 0 obj
+69 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 678
 >>
@@ -738,7 +745,7 @@ stream
 xœuÕÛja†ás¯b[JÑÖ.Ò¤@w4½‰©Gõ wßõù…ä§´ºŞÙá¬éõİÍİ°96Óãnyß›õfXıaw—}óĞ?n†Ii›Õfy|9;/·İ~2Í—ïŸÇ~{7¬w“ù¼™şÌ›‡ãøÜ¼»:¾tÇİÇ¼zzêÆ÷“é÷qÕ›áñ÷ïOûıS¿í‡c3›,Íª_çÏ|íößºmßLÿñÒÛ#¿÷}ÓÏ­Ëİª?ì»e?vÃc?™Ïf‹f·‹I?¬şºWÚ¾ó°^şîÆ—ggy,²Kv;+—è¶º.UkÕVµWU_T}YõUÕŸª¾®ú¦êÏUß¾u©ü¥T]ùKå/•¿TşRùKå/•¿TşRùKå/•¿TşRùKåoéoÏMlúsdÓŸ#›şÙôçÈ¦?G6ı9²éÏ‘M‹ÿ·¥?G6ı9²éÏ‘MlúsdÓŸc2ú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_á7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßàwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáúş ?àúş ?àúş ?àúş ?àúş ?àúş ?àúş ?àúş ÿeC¼lì
 l»×-´<c.¨óJ</¬œÍĞ¿nÍın·ğùJˆ Üendstream
 endobj
-69 0 obj
+70 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 15961 /Length1 30620
 >>
@@ -802,16 +809,16 @@ O»Íñßÿè°Ós–xêOSO1ïË¹áĞJË'ê‚6/æ†‹Ë‹¹á,Â€–±–êÎªÖò—¾OrAÇ„1¼IÇPSÙÕ
 Gc¨Áÿö¢hÚÏãp…ß64
 ×İğv”÷‚¾ëÿ@ùnèï´	Ş_0# 1 O{(În´ùP	`– bh§V@é^À#0»Pôj7àmƒw[¡t7´¹	Şï…»ëb<Éíøf´3öKØ#€±à®G;à~/:€Zá· 7Òë—oŞzHY)ı7AKf”È-´_û)M¶PZùP.Ôš—Ä,*Èuø`&÷Ãß™ıóMë¡oV}èF¸S:,¡T"4ºBø€â„š¤åÅPÃNxë^‘{ “ú·QŠí¢¸ëzÚ2©ÇGk&XKÑB€ôÁ,Š´N¯{z…ğfîÙŒÒ ü75NşİÙÙÿ½¤¾İà‹ã`«/ÎÇâ–6Ÿ/;¼™ü—©Ñ0Î[/©Ô,SpIc 6ø;t‘ËÚ–´Â;)@ÿeÔşğendstream
 endobj
-70 0 obj
+71 0 obj
 <<
-/Ascent 805 /CapHeight 716.5 /Descent -195 /Flags 4 /FontBBox [ -94 -182.5 1116.5 918.5 ] /FontFile2 69 0 R 
+/Ascent 805 /CapHeight 716.5 /Descent -195 /Flags 4 /FontBBox [ -94 -182.5 1116.5 918.5 ] /FontFile2 70 0 R 
   /FontName /AAAAAA+Lato-Regular /ItalicAngle 0 /MissingWidth 531.5 /StemV 87 /Type /FontDescriptor
 >>
 endobj
-71 0 obj
+72 0 obj
 <<
-/BaseFont /AAAAAA+Lato-Regular /FirstChar 0 /FontDescriptor 70 0 R /LastChar 127 /Name /F5+0 /Subtype /TrueType 
-  /ToUnicode 68 0 R /Type /Font /Widths [ 0 212 0 0 0 0 0 0 0 0 
+/BaseFont /AAAAAA+Lato-Regular /FirstChar 0 /FontDescriptor 71 0 R /LastChar 127 /Name /F5+0 /Subtype /TrueType 
+  /ToUnicode 69 0 R /Type /Font /Widths [ 0 212 0 0 0 0 0 0 0 0 
   0 0 0 0 0 0 0 0 0 0 
   0 0 0 0 0 0 0 0 0 0 
   0 0 193 343 397 580 580 786 703 230 
@@ -826,38 +833,38 @@ endobj
   504 512 462 300 300 300 580 531.5 ]
 >>
 endobj
-72 0 obj
-<<
-/PageMode /UseNone /Pages 74 0 R /Type /Catalog
->>
-endobj
 73 0 obj
 <<
-/Author (Guowen Li) /CreationDate (D:20261218234340+08'00') /Creator (Guowen Li) /Keywords () /ModDate (D:20261218234340+08'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (Curriculum vitae and publications) /Title (Guowen Li | Academic CV) /Trapped /False
+/PageMode /UseNone /Pages 75 0 R /Type /Catalog
 >>
 endobj
 74 0 obj
 <<
-/Count 2 /Kids [ 16 0 R 55 0 R ] /Type /Pages
+/Author (Guowen Li) /CreationDate (D:20261219002057+08'00') /Creator (Guowen Li) /Keywords () /ModDate (D:20261219002057+08'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (Curriculum vitae and publications) /Title (Guowen Li | Academic CV) /Trapped /False
 >>
 endobj
 75 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2639
+/Count 2 /Kids [ 16 0 R 56 0 R ] /Type /Pages
 >>
-stream
-GauHN>BAQ1&UsJX^gg+Y+iK'Wfr+[+[Mp<8l=9(c8LH/F"\FMA6Gn^%pXaUT;RAhP(.b!<1(M@o&DunbpY/t)$1d!rWW/#XKRTJc%i5?\MIm5a39FmtNQu/afF'/")<sHXjU&Rdg0H[,5nMs.N']?o@41nQ%l%Pf@KE?LYBQ=uGu>Nkf"[m22`1DiqsMto3!ogSKNeur+Gcu8NEV.ASk%^o_@PBjTd17WM#,Gh%O&``n1@>`dtDs'9ET<]G5Cb,k0k2/qq#cqY`mDBG3=&C*LjgU?%#,iZC7hq6om\J-=']Lb0`&s.Z5%)fc879]ZNoWQI#$IXO,X@<CugQVB8fEkjj#'KrnU=DTV"l>3!W8'F0W_amt:G^SasW"YO"]XQC7XZQ2sI+c!tU1__e9&JiTg&P%&3-eS1@dn/-KH'g;$9+c_ro`Udr\!E\dUZ<[-2X_]Qs3d9GU;2pBPK8-=aBLp#i)IKq^de\@8=Of6$bk-PWk-6U8O*,s-*q.i[SPi'kqFEl5W^8OA_8Bb-fV93kB-<uK+^$B,ao(qlD)Th[s<Pj`:mDf,;0l[4[gQ(rE/6je,kE5d!)Kd165KJM@bH@-jrP-UXj8`MAa4:j9Y>Q$sj%)l.0U#?0O]ZUi0pu)ZjH82[o6`4dl3KR1,oI?Kk.W"E_`#B@+NVkXim:"b^?A,YiG2981s-Rd7K5-@:dh\Ok2$:/%ZQj[g%WLm_L"iK#b!4/c85*DgIin/j>8%Lsm`<;0enU;jN;G/'EE9T46F0Y2N6OkQR5R(+VF@22OZp0dPu-K`#i/4p=aZE='RnN"GFJG>D+7T=nDP=1`HA*4K7Hmu+m63`[t+/Li</XK5a\Tt:&+P(=6epg!DCA#sgGRU&LO1t#5kOU1+JHi\A#r)O3p;F[0Dq5*rTYI+88P:$37h'GXaDe:Pk6iC/I?"Y<NXB-Vn):'(*$(-.M#-DF1@S<KhAjd>XeFgL!_q$A"e=s7%t/l(^9:OAWqk7R`qY24a[%^Y!UP^q-O!I`7p;>c#;(?+@B"9OYn^rTQFToEn>CQ2(HU+YW1U@VI[8Ra_hAY0egT`4rhdM7B5f=ig">'&-$qPad[<5K\ibo]>5))@I[-9`qbGD1I$2$,kLgI\K?>@CN\Km]`bu`]6ncPk@uSV0",(iko:hbrWa%iI>?CQUNa%CKYm]?u#$m!rDrqYu#6N9Hq6!p@`-7`+4[#MtI1YbQl20iDcIs]ajW)5-*D'6!m^6XfNFT@#)KE"!rn]_.`O7Cmh6l)[$rZ][a,@d)!;BfW\HmhgCb6*0"DH.</oMu]hh5BIJa6#^oNPDV9^<>ShecqDgXSXS$0kK3=k=:M]1iHN$D`o_d%1^?j'"pX`tE_Re$[?e#J0sB$'ZUG#P37TIXqt15cWckP]FiXY`0;iohC']!Ghm8#]0\Rh10t+eMFE[jKT;?ZUY+(-OsP^6^m11g9VZn%uEV(!YIJ%>ubXAi/%B=;PS&@>6UWq2n]V"SW*_\d/;;F)r(k3Z3It?`hWV>*Og9_5%X^r5OKh;=,pcShZET%30*e;8%Tbm/IgaM>mpR\j$)bI!kJqNYhP_Gi_j>;QS6j3"&)dmP8nuGL&WdZVQ!W8\4[+,>5Wc&gP,H;%-I\5"(CfW3jfEi&b,sK2'TmDl:T6/<Fqpm2..7n68ttj\IK)U\1VkbWTd#&8u"1V7KD+7*7+#NN_)^JF0c.\qRO7UMk@e2\-(<9p$e*Seb?<kOGd@_^8Th!Ll67Z7fpo%kGF@N-3SbF#T."=)MK-S0aZ04R1_HG03)_;Y");"LKO4<,i$m00!0G/$fT@5A5lU+&>B$Jc`/gR`cjABG"VqDlAbmoOB#r/K>3&$-W<)))`i[>Zb**)P\)],gep$>6^LSebZlIX;+pO1MbUoDOFbr\bXs+#\A(&)YB9)W.Pr_I6NuKLdAH9I]^FLGTl2lbo/Hj;E<J=s>(AN-Y(0ecNia(EL`ORp/l5&L<A2-"pYC?`=)'TNXmuIN(Gb7YFC]9k?!B"<1+W7)V#csGD4^,q.<iWiZHT':>2-O9kC@]W6*4t)>)Yd%Kn12mQ*)1J\c`C$p4;b)JArB6S4:kW&N?)P$3nRD^d=`q59,g.WOGCQ5F?,eF7W,FK*RjlIg4KYm$2&K9!heAF<sOGn*gTr/+jB*5_)p(i/&Kfmsj#1gDC(HZ!4ABibFlU6.3RP@<\EU0ho,8B\H+t/%8iuX8^TIYg_HGVKL-\Y%3AuPMYV!(%@\5!U*F"9gK.k+>e9CEE>)44"$;S.[Ne.:FOu^0UbY*N#Gh1*qb<&H[;IpI"!;ACpLThY4&F!'nQ74r`gSV;K=s9,YCW-"/UE)q]jS!p?lJ$Mac!=&ps=6.!mR)ZZBN$5VX8*5kfSUnFtaSZSp%@4R\qir=dWHUbGdi.o^CZ?[k]kHW06UGOa1-?o&-S^H;+N/5oKKiG`pu(0W$UAhruBk5=XfN),0#G6EJA96_uU670h*1`ahAp1oDj.<K:pB8D@'WTN.%'$XD`%Tg(TA7e\/bZn^Kf3//]`i@[^a+qnooq1s1TX!>^39mIG8@grIg8kaX8k.OD3q(dnm_&CU*=Du\^pSL7h9DX$&]F,=]J_s:?mReK&KebR6H<LGMM#(DoDrfYfS!$!#Lh.FfD~>endstream
 endobj
 76 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3762
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2716
 >>
 stream
-GauHPgN)%.&q/)-i,LCp$umTWQRtY7*2i.f@k3bqDi=g'Qq4#?OhU26DhHQ!Zt2OrZo(jg_JshINQ+!7c)(aRi'1-=3Lh;cEIe&T'1=5eg`aNh7tYl)1AHA%7@@P^q(oY_!<7_rn%pL\Q,H9`$4WkO-i393dD4UsQ?W0q0C?\H5#*ms64_&]M&F=D8Wt$L'=a.gLWh%>m%7t\2]DUp"K!H-JO7VRF^Pdm9VOcR]NTsN!)H."$H'5U^hJopkldQH)FgYb,B.QIBdaOY9[JTjX4%R^;h:N(,c,2uXmS>@6GWOd+]m8Bk^!I]ERf#+KI`)s*)qrUZQJ<AHq1$N6=0gKd;T0fQ2gr?<Ek!sj1^ujYZQ1$0hb^2JHuK+>.`k`!(+SX#KhH%YS-Q0$ECd#H-S3/eX,<_fghSAa%,>Q7GTcl?,ubCBBUN[l,aA,ieP1f1kKMar[u,'/1/]#@<jlH6h;8!gZuROE2@)L<k;D\aeOU[rQidZ>67ZReIkE;5nVCp6<6Bl;uCJhqAq$YJ*[XW7[SsK0E;)#V"eG4LB0.GJVk?ooIZ<h8_i,;)?pbOMRs_s.8F6-f]%.dNNj$.%[S3/Y/b.K%E)cAJYOWR,a0i?\)TFgN\tY$NF+*dBFCQBY^R8JF-6AYkYpF@+;GYk325UACW`b:a<MCd`*p_3(T:+Yi:K-O,2bIRW=.!GO^"W&&'lsO?m:,O?-J/SZ&S+!Z1BsZ/si5q!BZqYa\]&>lqN*X-n\LW%9d)l9nV^PfYHk*3hE1i<G[i/"J&<9T2o=AlgWjgdmN_7nhQ7lIE65ZnLQW's*%U,7Fu-T9]@&?SaU8N)9l!LHHD6W3=`M)VH(D^%?!9(Z[D,Y$W70g;X_W]=&ZasfNf;MT*e-s3L']l"WZ$))rUG2HCS)G;_ok.TJh^]dfqOg]oYYlUj]:M\NQ$5L%!c*M%j(H:DlEO6==^JSBp+D&0`gIB6+p1"N&aoVk$)WJ7?eTEGUDFaf#nOL%hqMZei[35G8_(G5qLQ.P-Y4PPXC;*=9.9J.3Lk/M[4qo_T5P&!&c@!F&hDPMC7&Rto=<4jmKTQfmU5(\LLs4+e`^I+lp+WI@IG?g,V]g!+r!Y`<B9j`c:,?h1L[khb30qS&bK^Z-48<HWDfr00HQU'+HI%T'WEo2;5#m;lM9A3V8Y62>?h`25a$07.A#+U4d,4_:2DQNGo(9*dgh?oFhRc9WgW\/'15=+r>]"?7#'Qo?V]CVP7g68H^E.oS>0fb;.dNT.AE:t_gu3a&duCQJFl&lYft$VjEHI"XdVM:qd*G42WX.rSk#h'f`39NqetkOhMqH"f3GW&nAhmImi-2CfHmc7'%7&TIbdXL$2d@7D@Eh,4*3K4:La)Or)ITFL*;c-XSgSJ`?:jOGn`R<X&@G?D\J_);`QQeFGpVbe-o_ECV7%0]$QZg53Rdl7C$J.MBQ=HgLE#SpEOc!`XC`3q;W%(P6NRMX/TVl=$[*agInDuog2a0G/..A9'P1m0IFDg&YGLr1QJOuO<])=hTK,ebi8#.5'`9;`6q@H-q4L7]!i6[F\+$&I%7[B#P7\:ugp3*_`UeAE3KS&U[3A(BkF=28gcO^q1=%a]N"^qR_jk!u,Y'-`$.`0:X%bDM5\UCtkBgt&JJ'7mrH>=!H#YIbcp<PJKb$uTdk$1#17]N"1!e,#k^=^Ng&l.m+gn%2brP.$pV)@LYbK%^]O:tn8uqpeils(-#i^`3u>Q0b\UM)HMZ4HA[(75CmkJa-C#QO`Tmipm&A_[\YCjH75Y78Ui]^pFe.Wh>*1jT4$Ajo;E=;*]s`BqXfs:RKrZql&,_(nfckp[^BaC%`G#6+N=M!`NtSANNl7c30CH6W,(5TPUYFIJ*t_(3%JX,q^V5jISqsTkn77Y%o3TS8p/Jk2a!pqT)*MfJ*NSq'!`h@)&1@#g5lQktg+;S,.]6^#L?e]a(B:'VeY/=EQ0Uoe7E"<hADo+?q1QcY^kB/EV/[VmF/>7(H_#f1@eIM'd7/!Bp&B(Pr,)&?%0d**+=L;fq@$'S1g+'BZ_XnP?C1:BhY(FJo9*!d&4Hc!33d<!'DaPqDkK:<k-?4`H:b2Ye"f"@iK6nlX)RVEC9*XAR!lD,u!uI&D'#%S>R]j"Hjc!l572>u5E\B#Uk?QO/7(Oq8G"2Nl0!a,s3Bads9c))fne)effEZtN3U(1L$(p)J$T2lCLM:>\hKc;%,0d,<*6o5!egJ48E8b2+lS(3(njRDACANgW/W%@[P7+$ojhgjn[^B(<bUp!P,3XNX%?g7=W.`--OO7,U*XZD$^Y1Tf'FM,%lAcl'dT^!9L*3;2X.=[-ep=]om`]blbYL8jXgQCB1Y.\mQ^pG"rD$:L/C75q*nCp-,<Lq"R\!oCn9-@%LhlC72q+Yad,\3O=7aV7E0p?L=PU+cnaF9-,XKJ6!K#2S.sT.ddsc7Vc\&ROP9<F^]+5NK`$EZTTo5)W&qp$!IIkLHJ7>Mu5O='qU^mF4&Yh,1_'9WiHbKo0S.fMPKh.f[OGc@/dk\2HQ11;gCfBAWab;G;4FB.s2H&Nn1DZ$=q/7$m-hmp'Jh:s[;IG&UDUJB:Z4An"!YKHrt\::.Q+<sPBqP*6+"hJ#p@P6Yf^K138HS3t"bIF9RCW<-H`(S!B4[G;cofAbd$bY1t=#_<Xg.qZ6%6NS[n?#4793_-t46!TLTC&eB[pjN_,<WaHRB["fj70BKW%lpgM@!QHVMQQ\^"*GWR]=W-*HA(X?@KrX]d0TsBd*Bh&hh;rm'2pt9LUqbKZW1C6i44WQRU`\jlc$!WK4:;SS7ZB_aj\Q.HjZW4*Sj@Epq(`Z8jcWBA9tGjHT"mMb,=sqR)@30iPai_np1KM3Xe:hncmD=?]otjPg[[DQD<$mk!4eH[\NUT/;OEUidl&7Bd"57^5)kbRf]4:Z@!J3!N(!f&'=^Ll,.pj/!Z*ngAPt@S^0C$EU2W4DVSFi_5?ktZ@@<+H0Od,?K)b3UH$l3MG*>HkK*kt`cs?R>Rd;WpigRq=iXZS4LV:q.l^IFdt&\D/CXd/q_WXK'Bf0Jg@a+RH+ZCH+qs7ge_83NZ3+'qWE[!l1).*HZZh.`!iX,LPNVjVY8JQEUoJ.Qr^UE`hhc=+S(=B',-n?8f^2t;M[OGuZAnJY1`T(8RLR=!V;4,1mXbo2r+f_R8ag!._:!T)0NlcM=n3DB`Y-UuDI[StcXuYS6i5#IP1q@Krr#=P`^BJ>M<*Dp9Q-LD2^9Td6-)FrAa`RuV,@<O%^r_bX+9ab$K.Gc\BR,Thrg)[i_W8,!n6GJB*^0lFQ7so;p<84EO!j=84^>Z$YKr'mFdKJD(X#O]Y>PtdHD/?9L<<sT=MVA,Ic2CY_b5t^E'GRqN#c*<JL5E)SRN4P4U2+,WH!1%oSmXPBcl'o.bZ"j>q.'#=;nc(G<?<EGgee,[]4"ZoZLhR>6Nag%dH0F4sMf`9g2R/kBh@:QjE5M7Pr([))((#2q(0B]^Jom[<f@NCpJ_jdo6tU^gY_gTF<:o$WOG[H<!6"1Wu$#HF9Rdj$8X*hgZc\,"*1cgoAs9_J6d2gGa[)eBpCOB"Hn,6*1F+]:0&^=@>R#p;sdJ,QoC"h(R=i#K,tEIdmo&d[_;,>iDj+r?nQ790PFWdNp?^!GU,cjk:u(NVJa\#N2#o;=`O;Q]*LXk$LMC@V6tbA01f^Jd"uYo^=#r6VLU44`$)6HMSSq2M$>RmRb?Q]LD3iY=_&(m"==$rQJsSK0?LG=R?ZDRG(j57q254o4Y4rd6:r~>endstream
+GauHN>BAOW(4Q"]^gl)X&E6$<go#98gM>E4\sD&eG4G]5OG&iB<*nRo^V0pu78'FlJQ1(>.%28&^2s7u3<0BVi")gdNn4R80LP:]#U0u-(5QqRdHh(.cVC\\;W]dbrQ^]Vn-E`Oi=lG]JAX&Jd;07Rd=6Ft&\Ahe0XZ8@\Lc"#9$rXt%a@22g%XpH;ifre'EAa55VR^2U(TD"+?k)mJIdGFgI7e]&mgC*h]3_(L-sp(R&HbdnLBnEjRhg2rV>j2)*7Y;3!S$Wk<$:s]0!hp@s+t1qjY4JHSd=s\Om7*;flX&S$Gj.R`8O-YsL4:UR@!@WCb>)kq/@c3aJm\M1/%hB9hSiGT&1Qpl>T3F9M4dos%jC!/jI`kt7e%_WNL3>No)sG,R8#UO<j(TEM[!PN=#(s&i!cjLAl&`+iW<38ILd#W]gAVP0Z6O0E"UNB"Ma4Meam*`(3&cbkD:hAQt3,>USgZtfu:3_E/A@/K;!q(I_1-47Do15X50M7`r?$;Lc+"alQmJ@'auYi&/[XNCbfS+XBX=#+'a_=e1_F#m!O*RIgn:)WcIY".94i1+\WF\nglRm^2+)h#(2(cK]ZXnY)<E9%1tUo-aOX@k.XP$6eJ')Gqr8nRT#dN0$-j[JScEn#b:5VWA.L5S?(T>>$QC@,1NYU`q7J925pE*X\*ju$@KTgt=FN_G>]1'Tp=-ik>dL`*QR)1#8f=93\MdY\^OQA%Yp9[.]bBEJt>#gP^KIN"Q`h'=_[9OJTaDBHur:)>ZWhMra`TQ;(m&:^i!M_`mbHo"hq?3q&B`d4Bf=j(I^aiaqY9l<jj%Xt-]$/WM^$HXPP-jR>4645YP)(7Io2M$9uDLf[R;$q8o`;p/'>]+:BnJESg*dp0ucf\kED*K]g8Ve8&U*ofB\6U&<4FY$tP:#N3Np<G?.[:R<KTH'a^B>"\K[3*`E,cqZ%S08]?$.)(GU!<o>r,J"k`2T,'6IL]hg3L6+5a"M)\k^OIf+(W4SYEd2"MEs50.2r6UQ'nV.jnqd^P<P.^RB*Nok)E.:is<RMC.B@h%[I"_=#HH>2b2>R1@BNIn=mY8Wq=#,bppNP/X=kh5_L3icbmbJWP:FajD><f-(oGA7o4UWaE5:R=?3.YGr+_ROq2^Lg^`4WB`I0eW22&DDi`nmWfd@V(s6DSWtRX)%cI,m:#-\$^"(\;etA,BMA]4P:2J=(aJdegA535TkNrr)'l6f9kVUNn"=^_nci]^%VkiSS1@%CULc]%h*[N0*ZXegj<qM+q.nbZS\=`Va8A5c,_4/D7\75\ChYa+*D&D$4(9"KgnJ(s#'bu?/)^8/^%^7*b7%:=%cil"K+LMko*%"_(f098:$6AbE$gu*o79eO?gFn4"r=ci<ST=!Mg]q67I]D"ku#QPb0d7(ViK?L!]8:cjf2O>s8:Q6HpEW2sVB<3cP/[^X>60de[R?4sUK?#Xmm0F^;#,!Z1eW-L`auZRrjdW1.)tJBl.80c8>P'b,$b>Zh/8P_1F+qM;t`.J?Y%C?d7aIcpX.lHlt*Nae1fR=6Q$e#rZu@FBB=eOD>,mRZgsK8VH8bC%("iE'Gj=MrNMbI1']=E`R%J&AQJaH)t0c]]fKrYqCp;RSsCUbJ"sG/1-"[H67L4.2eg>!f8+RquU$O>Vo.REshV%nLtHNN#qXNi'd/-l228I5=LQLNtnlIa`">7^G,`0QR@XU36O5=)?gsEsmZn`R9I:V@h&56gbNE">sKL6tp`ic%m#=0>J/VKPit'eS8n`j8g)NACLqLaSJbf2XRr:0>QfDMj=QT7[?GHfdV-^3jSZ]47<!3qAc_W1oQ\"<K"]+bJM%(l<9OhNsuC2EpNmn3s"#^6K#(&LMRP:$fVA39K0d4ca$C2)@nKC'<\1%L4%&BRAgY>`l5_*1(:B/E52g-,@nDEBS<1UHZ%;J5\0SXr]IaoTtEHVI?b:qEm^HLg8/3uaM%iWVRF6XO*g>=cZmj69't#C45Sf1ZraCX)'n,2%!^0iqf[udga2%@T:#3C@D:EZk5o^@V=pPuKhC_6Fff5h.auf*9#.[o3FX"3E55%!mtGYN3iW:e<Rc)2eM./O(#4aro@_Y8!!P9t*O%/4KTA6&Yeq6-H/&SdK?A"9],2?,"Sr/]\S3n79J^,G7>2]);.Z1O9\a#>Pk@^*Jq>uCW\5RTVTr&`J1]8g=14UBHrBLm)d<p4!,<R38?WV=f*4)67.f3"r]Sr[*'V"O#R%Au-TXf2qkhSCD%L6]Ho!>f=3GE,K4c%TFpP3a[VLMuZcQM]oC@=N.9b;X%u]U[?XF8;@O2BrS+VD/<=]&7pE[>S2c/7%mbFBLe."h$*[59ETe/JrHa0r=RI0Z+RS031]%8*aGOMqdHE7k"r)TuQUiUCBRiI\4.g#GGr@(6WV<!$RJJ[j&]hC*'IS'4'D7G=U=@@^jXmc!\H6G2QY6S/7`SdD?iUmVqqr+qg)\cU4U4B=rGg.g)62d;6VT`M'MI#JIpC?9`Rg5n`EWR`XrAH^O5P:-iegB:)F*3EW=s`dQ3nV*V4hn`OojV+tWl45?DdULL$IZegFcOiXdJu`ZPO$(r:QQ0.;U-H2-(:kl"C0>reRhZibZpu6='>T2`[]=/JhO4]eGZgnK5/'4)%%<=mp<VCf*5(u,J+HG]kakhhcXK@huSL3kBh]"kdpuf3rgqi]1K4>G]:UEKJ;6B0F5W`/I6ZXG2M(A-[u/]L:;F~>endstream
+endobj
+77 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 4019
+>>
+stream
+GauHP?!#dj(4GYTd,Wo.-Q7D+k2ib1YI4O=%&D@hRjSe9e&8,D:#Z*JHfThkS#0'DA6.;3+G.%DFL:d&3jL1Yn;l0#&#T]H*MD:b.&%+ZD@mUcTYVL,*k]>-0J5A#IkC*F^n8tB07k@<E,83WcsR2DZ2[(1iqm0n)rK7#LNtPTb&Lb?&\:d,D)(o()Z5R!s/ocI9b]=\rNuqV$,n_E$GaReR.+Lj*]V3A#!8sXml!OGY(<:+i"Z#GMJ7pOifYSh?(Sd(Qq?rK9ib'.d!=MI,UN)\V0ZjFTW9Y<U.EHQ$(fn<@T"0?Qf!ja&0jkeD$o16cn!pFhgO<@=W"e9*8:;<NWMoD\o6F`YjoEX]n8IqpD6=I@E-:W`O;:Fb3-3-0VQT\;n-Njdk0>**^DEO&!:;*(h<U<nE9lFmqc%u:+J7)f/kPSfrTChO4"=qZGV(NZ9*/t([/2"bHWYG$$bYfSX%R9or?Ld'*\Zh=;K-B@bKGi4[42<cdf5R"";f54:))":''G"7A,0$@_n9;JiRli\etTN"HH<G.VZb9<b6dBkf-'m,oR.W=lA;8J&.X=7nnh5$36:q+l,,"D&X<Xrm/!jM0Urtp-Xcb'5g#N_$!N#&OCKK)S:iKkV17+J/")2U'(A0V6b0,Tu1l7/(@dfCJ=NL@8?agM=UbJ'fJB(5re$]$NthgiRCh:-++)3\[Fp:5UUR+7rq?-O[2P,4AOtsE!H2=MQdi,Y"B4I(-unE1T\F#_^:W1j!r=#8H]U/./^r8:$=rUn%C[8GiNYc$=7&<g_=_?5<QQ:O#TB@p(_QqPO'OR:e%o=Nb-\*&P'aKlQV?>2g(;uU53nnk/H[gFQ@=XD#jYCqK+qo9054#QaRmGlt[UDN7/E)3P$-,KghXq-['#.pt,kCjd5p*FsDAZM1SMfH(R9AD2&G)7m]L;$#<u:>_/:3-AKJKRF?<O\$M3]bn>UA9nRD&`pPo:?"D0s-%R&ULN!8jJ%4bM<p?WAO9\'Z9%;$O!)S;o@K]qE9gm_X2XtJia!n\VWI!\d'u`O<mtHOmI)SJ!9f3FbNDHO8nK$a:]A3JQI[:-n$7c>?fGn9Q;)VKh*Dm<pg"0P[Phqbp_4ljp8>io'7IU$Fed\25b7g5qhOr"t-YQKa9^;0W5oOA`gRf_?UQkY8BrRtkgOP\ZJDSt!l@:%QU-K2H9k4f1a4QeG?jj5#%DqsMqAGUVJC5'5qrD)T)m0;jKU\Y!I&ZHl<aBHi'3bZk&MOMZ[DprQ!,Huc&EX<b6]<H-K[h6d8W<+$CeD*:HYNI(#)WL9.j(br=g(2U,@JP=S;!B6UKB:XK!7]qcd1UiddL/LHa*^E@&>B=cV7VY;8WD"[-1HN:<rFV#7/%hYf//aT^unr]#?C41F@&(dYX<mms4F<I<Xcios8c2<4ZL!ffl5*USXWr7Vk-8]Xo]\>qLSH9LK#\99d,o__OF^_1Hq.WG3N.Ks:aSSHp)9o>0+:hmJ(r^4W)75ZAF#<D24l>^F1/`>5'7!cZ`/-c,d/5qi]`qpJR2cRFQ[/Y"]]D(q)r;.nDdo7SAT+PfpSVBdPmm)K[9/uM1/-D%X!$acg1,H:Jh05-3\iL^qV)3sij)D61b&e]dSi]"r:81^7='8`Ref$SA@3''fmEni_[0fT.RQpEe(>ZY++1(.YQcL*qFlGVd1V5Z[9:L3PG\1Oah7!b&ic&5gsq)!43]!Tr![-5YE1I&)o4&%NX./;qB$A43P&h+H`k^O_/$3@_X:S)])o;J5)'UB`-6]el)CC4=="ldJPml8]s&As-.3p))8Z@,#]&qoqsV>6m1_AK-dN+5Sl$<s<d#FsYa\\X0j/c0om`s0gQ;B*V5Q;!,XW%P%YK=K8&6;\""ACT!mP4/]T8J"S9U`*W[ibRL=[d00[8W`nZ_mQhYj5XW+q"XCG.UJ-l>!^i4*"rl\h8n989j>b[_[PiVme?fn(N^)VZdU,3+/?_9.gpiF"#RMPEHdfe[p"9bnu<P\hFV--H98C"^[fbkUrAlVd9IpVpjj89c,OR:.JZgZ.h[]HhBE#[.HW1ANLEsr.-=@-3DY7hFRA?T(cI-9$q,Y5LbRSolk)W7\saiPVHWI3XNN)__PE3d650HhY*95[lGc1XX&jbsih;FA.c+O^,U?kj81;1RYqm"*$:`)T3Pi"8X"$cXpnFc>.g(1%Z8;e'bWa9?>$I#qkq(0;g2&b:*VU(@IrV\MVaOMa@[\'>k<)ms(^Tf/YTl*.e!)[.To[aR(B.-G?>kZE9*)T0TUSLN,+k.6M]s7s=e2V/DE.nn8,\iKj60DsSC#NYduSsepn0!h5%.qVU0:ZGTMNX+PVtgK\oHb6&b;;&Pls3*i@G85b;C``5+i3[D7hFQKqbQ]m_L#J%)M3sd=-c`j'bJa_c"6b-q)c4=<6LRYn_rja8nk5+Ef+;&F(1fLe3q->I&+`#4(Krht9!NV[)mkT5"T.fs;Q@mEh10gpbFc(:!/;=AY;IJ-D)>`k,%0-i,\4T,)=o/+_WJlbG6&`.%OH-@Glk+1cg.30QDI$hu_C<oo1SRVmrIW^f!4f8.P9R3s=!#*d]..k:F/9RoLDRaLOP?#qPkcudis<+)4G0I%jeFReHrDBs$Sc@]Lc8;H\q-V-UWE&uh4KNuCOJ.BE[Hk=VHo#f^19XNS^e=o$c]/bPfM/'ubbGOZ_[V:B%@I;%Uf`B$lhl=X-5W-;\3@@jWR:n@\'9p419'6HLcXa[ddC![cT@[-^1ds,N<sF%\j,lI>h;uUS*DnIbk-)em[Z%i4`2/,-Yh(BHb9Cg0<gQ]01grfceH4Gfh&6;XX%^lniiCKIe:WDOL9=C$R8@\#<L>F]-RZ''Xj*:a@2q'X^=*&LR#+[68L"@C2JpQ0%0N[pmQ:8en59WVZK43?6MW50P^UgIn"AT[-?)4O^]A@$l0rKWD>s<($69WcC[^$9%+j$Gm!0as&a?G&kp8s0J9J\1IC2RsI7#@2oeIJb49a=CJa/]58WZBF?P(dE#K?%2s2\DkH!:*QIs@"!c_G]cVc1>,*QnlaC9Y9ZQVH6%fVSu+mFXWQ?Oji!Wb^YZoR??N7_I%gd_bg1iDgWOE0ALYn:>"VlOs&)8"8,"1eO.PCuU(3=Fh73m^Fg6=E>sEVUKhV&kk.l1nAu8Z-RPJks\k]iH2X&^f>t4V*R(VGW[O`Ts-PU%U5aSd=]1d]HMUbp\XF>\O_O)6k;tqG4`"Tg6.@4#$Cb!`1Z"?guR\k!"tJ#85\e;.h1jHlj_b"Y216MF80HK=Q#m>Co0QWZT_\BRhDo'RfV$WrN?=DEI[<RT=KChK([)o^o&3E@-?6B>l[d#*%:nY(*mSpmJ`LZSmYt8%@U+;=s-CP1/ua7l:3K:.I;KAZ<"iTIN'[+D=$RE6CRa:R2Tl&]cPA*XkrA0rEWh%drUtbpu3?hY@pbW<rdE`AlKGfAE/ndfsDch2(c'+MT0/jj.hP&e#Y/Y*WSDJ+Sk1*\`Q\+_1&mIX26&o6iOE7V=CQ:WaX]lRF@n*-slN@M@uD7pN]<M%hR%2rYn:B<.Qf\9o9tkN%0O'?Q/,_#UoQ6.gDIR,,uF$mXmnR0r9U.c).6WE!A%^1a34+;t'u1=2S>Q!WpKcLNT"CmM9'pF-9q%Cj^6F\%''C<,#$n(4e01&nC&GI%XnESZXBlj^8Y0&>1YZR"4u<V0LXG3Yc<WV^i&Mcm*:+!-Y81^beG9U?cC>Q?q&b^s=[O>XF+VOJC8rrg26*Q$Y/7e^0Qt6)!$WT;!hpXX81\rAcMXUR@1Z5rIY4M%L"j2_!seKi-CH*5o)ad5V_&O5[[_@_aLWAipL#@g/(l<s&cFK<RDnrq;[/^k$&)C\LoG@>tmj]+Ugfc]nP3hGo]i?\!T]&j\c)^g<[+OUjBi1-\VA6L(KbJ3f$b6!-?`=#6bMp/b$eat.Im)#l&fk^Fgl=LN(31iU&$X6#(S^,tM5D_0sQ#meN(?^mT6*%T)qRfG[!3DV]A;`@+"Ir9+@aX&k!W/\,kkVpF\\jp]<%h5dq:]~>endstream
 endobj
 xref
-0 77
+0 78
 0000000000 65535 f 
 0000000061 00000 n 
 0000000144 00000 n 
@@ -868,83 +875,84 @@ xref
 0000001009 00000 n 
 0000001186 00000 n 
 0000001365 00000 n 
-0000001542 00000 n 
-0000001722 00000 n 
-0000001977 00000 n 
-0000002238 00000 n 
+0000001619 00000 n 
+0000001880 00000 n 
+0000002141 00000 n 
+0000002319 00000 n 
 0000002499 00000 n 
 0000002695 00000 n 
 0000002891 00000 n 
 0000003196 00000 n 
 0000003374 00000 n 
 0000003554 00000 n 
-0000003734 00000 n 
-0000003912 00000 n 
-0000004092 00000 n 
-0000004271 00000 n 
-0000004502 00000 n 
-0000004698 00000 n 
-0000004894 00000 n 
-0000005211 00000 n 
-0000005529 00000 n 
-0000005847 00000 n 
-0000006102 00000 n 
-0000006288 00000 n 
-0000006549 00000 n 
-0000006727 00000 n 
-0000006907 00000 n 
-0000007099 00000 n 
-0000007289 00000 n 
-0000007479 00000 n 
-0000007756 00000 n 
-0000007945 00000 n 
-0000008227 00000 n 
-0000008510 00000 n 
-0000008768 00000 n 
-0000009032 00000 n 
-0000009296 00000 n 
-0000009554 00000 n 
-0000009818 00000 n 
-0000010082 00000 n 
-0000010273 00000 n 
-0000010460 00000 n 
-0000010647 00000 n 
-0000010946 00000 n 
-0000011246 00000 n 
-0000011456 00000 n 
-0000011658 00000 n 
-0000011860 00000 n 
-0000012353 00000 n 
-0000013100 00000 n 
-0000028591 00000 n 
-0000028822 00000 n 
-0000029486 00000 n 
-0000030252 00000 n 
-0000059272 00000 n 
-0000059530 00000 n 
-0000060695 00000 n 
-0000061440 00000 n 
-0000077078 00000 n 
-0000077306 00000 n 
-0000078023 00000 n 
-0000078777 00000 n 
-0000094831 00000 n 
-0000095062 00000 n 
-0000095730 00000 n 
-0000095800 00000 n 
-0000096099 00000 n 
-0000096167 00000 n 
-0000098898 00000 n 
+0000003740 00000 n 
+0000003930 00000 n 
+0000004185 00000 n 
+0000004371 00000 n 
+0000004632 00000 n 
+0000004863 00000 n 
+0000005060 00000 n 
+0000005257 00000 n 
+0000005574 00000 n 
+0000005892 00000 n 
+0000006210 00000 n 
+0000006402 00000 n 
+0000006592 00000 n 
+0000006782 00000 n 
+0000007059 00000 n 
+0000007248 00000 n 
+0000007531 00000 n 
+0000007814 00000 n 
+0000008072 00000 n 
+0000008336 00000 n 
+0000008600 00000 n 
+0000008858 00000 n 
+0000009122 00000 n 
+0000009386 00000 n 
+0000009685 00000 n 
+0000009984 00000 n 
+0000010175 00000 n 
+0000010362 00000 n 
+0000010572 00000 n 
+0000010774 00000 n 
+0000010976 00000 n 
+0000011154 00000 n 
+0000011334 00000 n 
+0000011514 00000 n 
+0000011692 00000 n 
+0000011872 00000 n 
+0000012052 00000 n 
+0000012552 00000 n 
+0000013299 00000 n 
+0000028790 00000 n 
+0000029021 00000 n 
+0000029685 00000 n 
+0000030451 00000 n 
+0000059471 00000 n 
+0000059729 00000 n 
+0000060894 00000 n 
+0000061639 00000 n 
+0000077277 00000 n 
+0000077505 00000 n 
+0000078222 00000 n 
+0000078976 00000 n 
+0000095030 00000 n 
+0000095261 00000 n 
+0000095929 00000 n 
+0000095999 00000 n 
+0000096298 00000 n 
+0000096366 00000 n 
+0000099174 00000 n 
 trailer
 <<
 /ID 
-[<a97d55c08bce87917fafc51567aec6cf><a97d55c08bce87917fafc51567aec6cf>]
+[<4b2fc1353183b7786843f4514a4926e2><4b2fc1353183b7786843f4514a4926e2>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 73 0 R
-/Root 72 0 R
-/Size 77
+/Info 74 0 R
+/Root 73 0 R
+/Size 78
 >>
 startxref
-102752
+103285
 %%EOF

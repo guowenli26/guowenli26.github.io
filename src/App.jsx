@@ -1,3 +1,4 @@
+import { useLayoutEffect } from "react";
 import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -9,6 +10,13 @@ import Projects from "./components/Projects.jsx";
 import AcademicBackground from "./components/AcademicBackground.jsx";
 
 function App() {
+    // The section IDs only exist after React commits the page.
+    useLayoutEffect(() => {
+        const id = window.location.hash.slice(1);
+        if (!id) return;
+        document.getElementById(id)?.scrollIntoView({behavior: "instant"});
+    }, []);
+
     return (
         <div className="App">
             <Header />

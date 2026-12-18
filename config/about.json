@@ -16,33 +16,40 @@
         "strong": true
       },
       {
-        "text": ". I work on "
+        "text": ". I’m based in Shenzhen and work primarily on "
       },
       {
         "text": "machine learning for weather and climate",
         "strong": true
       },
       {
-        "text": ", from kilometer-scale regional forecasts to predictions several weeks ahead."
+        "text": "."
       }
     ],
     [
       {
-        "text": "I study how global forecasts can help predict local wind and rainfall. My recent work explores how to align different weather grids, generate "
+        "text": "I study how global forecasts can improve local predictions of wind and rainfall. My work spans "
       },
       {
-        "text": "precipitation forecasts",
+        "text": "regional weather prediction",
         "strong": true
       },
       {
-        "text": " with diffusion models, and use climatology for "
+        "text": ", diffusion models for "
       },
       {
-        "text": "subseasonal prediction",
+        "text": "precipitation",
         "strong": true
       },
       {
-        "text": "."
+        "text": ", and "
+      },
+      {
+        "text": "subseasonal forecasting",
+        "strong": true
+      },
+      {
+        "text": ". I also work on federated learning and domain adaptation."
       }
     ]
   ],

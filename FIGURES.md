@@ -1,25 +1,28 @@
-## Figure credits
+# Figure credits
 
-### Publications
+The publication list and the enlarged previews use the same figures. Follow the links for the original source. Figures remain the work of their respective authors.
 
-- [ScaleCast · Figure 1](https://arxiv.org/html/2610.12401v1/MSLP_top_figure.png)
-- [Diffusion Precipitation Generation with Medium-range Weather Forecasting · Figure 2](https://arxiv.org/html/2610.12976v1/framework.png)
-- [TianQuan-S2S · Forecast comparisons](https://github.com/zhangminglang42/TianQuan/blob/main/fig/details.png)
-- [ExtremePhysBench](https://arxiv.org/html/2611.35005v1/Figure1_v5.png)
-- [SeasonRainBench](https://arxiv.org/html/2611.22281v2/fig1_teaser_case.png)
-- [AGCD](https://arxiv.org/html/2603.15260v1/figs/framework/overview.png)
-- [WeatherPEFT](https://rssysu.github.io/assets/paper/weatherpeft.png)
-- [UniFLoW](https://rssysu.github.io/assets/paper/uniflow.png)
-- [CrossEarth-Gate](https://rssysu.github.io/assets/paper/crossearth.png)
-- [Evidential Graph Contrastive Alignment](https://rssysu.github.io/assets/paper/egca.png)
-- [SeasonBench-EA](https://github.com/SauryChen/SeasonBench-EA/blob/main/example_figs/t2m_2021-01.png)
-- [DiffLiG](https://rssysu.github.io/assets/paper/difflig.png)
-- [ADU](https://rssysu.github.io/assets/paper/adu.png)
-- [Quantifying Samples with Invariance](https://rssysu.github.io/assets/paper/qsi.png)
-- [SPFL](https://rssysu.github.io/assets/paper/spfl.png)
-- [TTA-FedDG](https://rssysu.github.io/assets/paper/fedtta.png)
+| Paper | Method or benchmark | Source |
+| --- | --- | --- |
+| [ScaleCast](https://arxiv.org/abs/2610.12401) | Global–regional alignment, feature conversion and updates to the regional atmosphere. | [Figure 2](https://arxiv.org/html/2610.12401v1/V25_alignment_3x3_windows_V3.png) |
+| [TianQuan-S2S](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad15848baa3932c0d2deabf0e11d1dcd-Abstract-Conference.html) | Initial conditions and climatology inform the patch embedding and uncertainty-augmented Transformer. | [Figure 2](https://github.com/zhangminglang42/TianQuan/blob/main/fig/framework.png) |
+| [AGCD](https://arxiv.org/abs/2603.15260) | State-conditioned physical priors guide cross-modal decoding for weather forecasts. | [Figure 2](https://arxiv.org/html/2603.15260v1/figs/framework/overview.png) |
+| [GReP-LoRA](https://openreview.net/forum?id=mCiMdbopCG) | GReP-LoRA uses gradient calibration to separate a shared adapter from private client updates. | [Figure 2](https://openreview.net/pdf?id=mCiMdbopCG#page=4) |
+| [WeatherPEFT](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4e6219cc3913fd508dbd7f3f6d90cd4e-Abstract-Conference.html) | WeatherPEFT combines task-adaptive prompts with stochastic parameter selection using Fisher information. | [Figure 2](https://rssysu.github.io/assets/paper/weatherpeft.png) |
+| [UniFLoW](https://proceedings.mlr.press/v306/liang26ab.html) | Client-side multimodal LoRA fine-tuning in two stages and server-side analytical aggregation. | [Figure 2](https://rssysu.github.io/assets/paper/uniflow.pdf#page=4) |
+| [CrossEarth-Gate](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_CrossEarth-Gate_Fisher-Guided_Adaptive_Tuning_Engine_for_Efficient_Adaptation_of_Cross-Domain_CVPR_2026_paper.html) | CrossEarth-Gate uses Fisher information to select spatial, semantic and frequency modules. | [Figure 1(b)](https://rssysu.github.io/assets/paper/crossearth.pdf#page=2) |
+| [EGCA](https://doi.org/10.1109/TNNLS.2025.3603224) | Source training, pseudo-domain labels, evidential uncertainty and graph contrastive alignment. | [Figure 2](https://rssysu.github.io/assets/paper/egca.pdf#page=4) |
+| [SeasonBench-EA](https://proceedings.neurips.cc/paper_files/paper/2025/hash/dabdd0930e28cbda8da623129f6971b8-Abstract-Datasets_and_Benchmarks_Track.html) | SeasonBench-EA data sources and tasks for seasonal forecasting and ensemble post-processing in East Asia. | [Figure 1](https://proceedings.neurips.cc/paper_files/paper/2025/file/dabdd0930e28cbda8da623129f6971b8-Paper-Datasets_and_Benchmarks_Track.pdf#page=2) |
+| [DiffLiG](https://proceedings.neurips.cc/paper_files/paper/2025/hash/db7c4a8a0c1bf8b405f21c783bbf9eae-Abstract-Conference.html) | DiffLiG combines gridded forecasts and station observations using a dynamic graph and a probabilistic diffuser. | [Figure 2](https://rssysu.github.io/assets/paper/difflig.png) |
+| [SPFL](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d18d944ad8c7e8f9c80dc1a8754f00d6-Abstract-Conference.html) | Sequential updates with parallel aggregation and global-local alignment (GLAM). | [Figure 3](https://rssysu.github.io/assets/paper/spfl.pdf#page=4) |
+| [ADU](https://openaccess.thecvf.com/content/CVPR2025/html/Lai_ADU_Adaptive_Detection_of_Unknown_Categories_in_Black-Box_Domain_Adaptation_CVPR_2025_paper.html) | Black-box source predictions, EMA refinement and unknown-category detection. | [Figure 2](https://openaccess.thecvf.com/content/CVPR2025/papers/Lai_ADU_Adaptive_Detection_of_Unknown_Categories_in_Black-Box_Domain_Adaptation_CVPR_2025_paper.pdf#page=4) |
+| [Quantifying samples with invariance](https://doi.org/10.1145/3746027.3755053) | Overall framework, semantic restructuring and invariance quantification. | [Figure 2](https://rssysu.github.io/assets/paper/qsi.pdf#page=4) |
+| [TTA-FedDG](https://ojs.aaai.org/index.php/AAAI/article/view/34053) | FedSPL for test-time federated generalization with feature mixing and teacher-student pseudo-label selection. | [Figure 2](https://ojs.aaai.org/index.php/AAAI/article/download/34053/36208#page=3) |
+| [Diffusion for precipitation](https://arxiv.org/abs/2610.12976) | Atmospheric states from a weather forecast guide denoising for daily precipitation. | [Figure 2](https://arxiv.org/html/2610.12976v1/framework.png) |
+| [ExtremePhysBench](https://arxiv.org/abs/2611.35005) | Event selection and diagnostic workflow for checking the physical structure of weather extremes. | [Figure 1](https://arxiv.org/html/2611.35005v1/Figure1_v5.png) |
+| [SeasonRainBench](https://arxiv.org/abs/2611.22281) | Sim2Earth forecast pathway, training stages, and modules for aligning simulated and observed conditions. | [Figure 2](https://arxiv.org/pdf/2611.22281v2#page=5) |
 
-### Projects
+## Project illustrations
 
-- [TianQuan-S2S · Model architecture](https://github.com/zhangminglang42/TianQuan/blob/main/fig/framework.png)
-- [UniPDiff · Model architecture](https://github.com/zhangminglang42/UniPDiff) ([Figure 2 in the paper](https://arxiv.org/abs/2610.12976))
+- [TianQuan-S2S · Architecture](https://github.com/zhangminglang42/TianQuan/blob/main/fig/framework.png)
+- [UniPDiff · Model architecture](https://github.com/zhangminglang42/UniPDiff)

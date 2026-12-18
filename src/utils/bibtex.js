@@ -1,5 +1,6 @@
 const titles = {
   ICLR:'International Conference on Learning Representations',
+  KDD:'Proceedings of the ACM SIGKDD Conference on Knowledge Discovery and Data Mining',
   ICML:'International Conference on Machine Learning',
   CVPR:'Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition',
   AAAI:'Proceedings of the AAAI Conference on Artificial Intelligence',
@@ -9,7 +10,7 @@ const titles = {
 }
 export function bibtex(p) {
   const key = p.authors[0].split(' ').at(-1).toLowerCase()+p.year+p.id.replaceAll('-','')
-  const preprint = p.venue === 'arXiv'
+  const preprint = p.status === 'preprint'
   const journal = p.venue === 'IEEE TNNLS'
   const fields = {
     title: '{'+p.title+'}',

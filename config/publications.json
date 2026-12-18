@@ -27,39 +27,13 @@
     "equal": [
       "Guowen Li",
       "Yang Liu"
-    ]
-  },
-  {
-    "id": "precipitation",
-    "year": 2026,
-    "venue": "arXiv",
-    "title": "Diffusion Precipitation Generation with Medium-range Weather Forecasting",
-    "authors": [
-      "Guowen Li",
-      "Yang Liu",
-      "Mengxuan Chen",
-      "Jiashun Cheng",
-      "Haoyuan Liang",
-      "Shilei Cao",
-      "Yujie Wang",
-      "Juepeng Zheng",
-      "Fang Wang",
-      "Yerong Feng",
-      "Meng Jin",
-      "Hong Cheng",
-      "Yutong Lu",
-      "Haohuan Fu"
     ],
-    "url": "https://arxiv.org/abs/2610.12976",
-    "pdf": "https://arxiv.org/pdf/2610.12976",
-    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:roLk4NBRz8UC",
-    "name": "Diffusion for precipitation",
-    "summary": "A diffusion model uses atmospheric forecasts to generate daily rainfall maps. It learns from satellite and rain gauge estimates while the underlying weather forecasting model stays fixed.",
-    "tags": [
-      "Precipitation",
-      "Diffusion",
-      "Medium range"
-    ]
+    "area": "weather",
+    "status": "accepted",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "Global–regional alignment, feature conversion and updates to the regional atmosphere."
+    }
   },
   {
     "id": "tianquan-s2s",
@@ -92,67 +66,18 @@
       "S2S forecasting",
       "Climatology",
       "Ensembles"
-    ]
-  },
-  {
-    "id": "extremephysbench",
-    "year": 2026,
-    "venue": "arXiv",
-    "title": "ExtremePhysBench: Do AI Weather Models Capture the Physical Structure of Extreme Weather Events?",
-    "authors": [
-      "Yujie Wang",
-      "Yang Liu",
-      "Guowen Li",
-      "Haoyuan Liang",
-      "Shilei Cao",
-      "Zhaocheng Yang",
-      "Junqi Hu",
-      "Juepeng Zheng",
-      "Hong Cheng",
-      "Yutong Lu",
-      "Haohuan Fu"
     ],
-    "url": "https://arxiv.org/abs/2611.35005",
-    "pdf": "https://arxiv.org/pdf/2611.35005",
-    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:UebtZRa9Y70C",
-    "name": "ExtremePhysBench",
-    "summary": "ExtremePhysBench tests whether forecasts preserve the physical relationships among wind, temperature and moisture during 820 extreme weather events. Its 25 diagnostics reveal differences that conventional error scores can miss.",
-    "tags": [
-      "Extreme weather",
-      "Model evaluation",
-      "Atmospheric physics"
-    ]
-  },
-  {
-    "id": "seasonrainbench",
-    "year": 2026,
-    "venue": "arXiv",
-    "title": "SeasonRainBench: Global Seasonal Precipitation Forecasting from Simulated Worlds to the Real Earth",
-    "authors": [
-      "Qiuyan Sun",
-      "Mengxuan Chen",
-      "Haoyuan Liang",
-      "Guowen Li",
-      "Zhen Huang",
-      "Jianhao Lin",
-      "Juepeng Zheng",
-      "Haohuan Fu"
-    ],
-    "url": "https://arxiv.org/abs/2611.22281",
-    "pdf": "https://arxiv.org/pdf/2611.22281",
-    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:Se3iqnhoufwC",
-    "name": "SeasonRainBench",
-    "summary": "SeasonRainBench pairs global rainfall observations and operational forecasts with simulations from 52 climate models. Sim2Earth learns from those simulations before adapting to observations for forecasts one to five months ahead.",
-    "tags": [
-      "Seasonal prediction",
-      "Precipitation",
-      "Transfer learning"
-    ]
+    "area": "weather",
+    "status": "published",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "Initial conditions and climatology inform the patch embedding and uncertainty-augmented Transformer."
+    }
   },
   {
     "id": "agcd",
-    "year": 2026,
-    "venue": "arXiv",
+    "year": 2027,
+    "venue": "KDD",
     "title": "AGCD: Agent-Guided Cross-Modal Decoding for Weather Forecasting",
     "authors": [
       "Jing Wu",
@@ -181,7 +106,43 @@
       "Weather forecasting",
       "Multimodal learning",
       "Language models"
-    ]
+    ],
+    "area": "weather",
+    "status": "accepted",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "State-conditioned physical priors guide cross-modal decoding for weather forecasts."
+    }
+  },
+  {
+    "id": "grep-lora",
+    "year": 2027,
+    "venue": "ICLR",
+    "title": "Similar Factors, Different Updates: Rethinking What to Share in Federated LoRA",
+    "authors": [
+      "Haoyuan Liang",
+      "Guowen Li",
+      "Yujie Wang",
+      "Zhiwei Zhang",
+      "Qiuyan Sun",
+      "Juepeng Zheng",
+      "Haohuan Fu"
+    ],
+    "url": "https://openreview.net/forum?id=mCiMdbopCG",
+    "pdf": "https://openreview.net/pdf?id=mCiMdbopCG",
+    "name": "GReP-LoRA",
+    "summary": "Two clients can have similar LoRA factors yet update their models in opposite directions. GReP-LoRA uses task gradients to choose what clients share and what they keep local. Only the shared adapter is aggregated.",
+    "tags": [
+      "Federated learning",
+      "LoRA",
+      "Personalization"
+    ],
+    "area": "federated-learning",
+    "status": "accepted",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "GReP-LoRA uses gradient calibration to separate a shared adapter from private client updates."
+    }
   },
   {
     "id": "weatherpeft",
@@ -211,7 +172,13 @@
     "tags": [
       "Weather models",
       "Fine-tuning"
-    ]
+    ],
+    "area": "weather",
+    "status": "published",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "WeatherPEFT combines task-adaptive prompts with stochastic parameter selection using Fisher information."
+    }
   },
   {
     "id": "uniflow",
@@ -239,7 +206,13 @@
       "Federated learning",
       "Multimodal learning",
       "LoRA"
-    ]
+    ],
+    "area": "federated-learning",
+    "status": "published",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "Client-side multimodal LoRA fine-tuning in two stages and server-side analytical aggregation."
+    }
   },
   {
     "id": "crossearth-gate",
@@ -270,7 +243,13 @@
       "Remote sensing",
       "Segmentation",
       "Domain adaptation"
-    ]
+    ],
+    "area": "domain-adaptation",
+    "status": "published",
+    "figure": {
+      "label": "Figure 1(b)",
+      "alt": "CrossEarth-Gate uses Fisher information to select spatial, semantic and frequency modules."
+    }
   },
   {
     "id": "egca",
@@ -295,7 +274,13 @@
       "Domain adaptation",
       "Contrastive learning",
       "Uncertainty"
-    ]
+    ],
+    "area": "domain-adaptation",
+    "status": "published",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "Source training, pseudo-domain labels, evidential uncertainty and graph contrastive alignment."
+    }
   },
   {
     "id": "seasonbench-ea",
@@ -322,7 +307,13 @@
       "Seasonal prediction",
       "East Asia",
       "Monsoon rainfall"
-    ]
+    ],
+    "area": "weather",
+    "status": "published",
+    "figure": {
+      "label": "Figure 1",
+      "alt": "SeasonBench-EA data sources and tasks for seasonal forecasting and ensemble post-processing in East Asia."
+    }
   },
   {
     "id": "difflig",
@@ -348,7 +339,42 @@
       "Precipitation",
       "Graph networks",
       "Bias correction"
-    ]
+    ],
+    "area": "weather",
+    "status": "published",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "DiffLiG combines gridded forecasts and station observations using a dynamic graph and a probabilistic diffuser."
+    }
+  },
+  {
+    "id": "spfl",
+    "year": 2025,
+    "venue": "NeurIPS",
+    "title": "SPFL: Sequential updates with Parallel aggregation for Enhanced Federated Learning under Category and Domain Shifts",
+    "authors": [
+      "Haoyuan Liang",
+      "Shilei Cao",
+      "Guowen Li",
+      "Zhiyu Ye",
+      "Haohuan Fu",
+      "Juepeng Zheng"
+    ],
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d18d944ad8c7e8f9c80dc1a8754f00d6-Abstract-Conference.html",
+    "pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d18d944ad8c7e8f9c80dc1a8754f00d6-Paper-Conference.pdf",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:UeHWp8X0CEIC",
+    "name": "SPFL",
+    "summary": "SPFL combines sequential training across clients with parallel aggregation to reduce sensitivity to client order. It aligns predictions from local and global models to help retain knowledge from earlier updates.",
+    "tags": [
+      "Federated learning",
+      "Domain shift"
+    ],
+    "area": "federated-learning",
+    "status": "published",
+    "figure": {
+      "label": "Figure 3",
+      "alt": "Sequential updates with parallel aggregation and global-local alignment (GLAM)."
+    }
   },
   {
     "id": "adu",
@@ -371,7 +397,13 @@
     "tags": [
       "Domain adaptation",
       "Open-set recognition"
-    ]
+    ],
+    "area": "domain-adaptation",
+    "status": "published",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "Black-box source predictions, EMA refinement and unknown-category detection."
+    }
   },
   {
     "id": "qsi",
@@ -396,30 +428,13 @@
     "tags": [
       "Continual learning",
       "Domain adaptation"
-    ]
-  },
-  {
-    "id": "spfl",
-    "year": 2025,
-    "venue": "NeurIPS",
-    "title": "SPFL: Sequential updates with Parallel aggregation for Enhanced Federated Learning under Category and Domain Shifts",
-    "authors": [
-      "Haoyuan Liang",
-      "Shilei Cao",
-      "Guowen Li",
-      "Zhiyu Ye",
-      "Haohuan Fu",
-      "Juepeng Zheng"
     ],
-    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d18d944ad8c7e8f9c80dc1a8754f00d6-Abstract-Conference.html",
-    "pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d18d944ad8c7e8f9c80dc1a8754f00d6-Paper-Conference.pdf",
-    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:UeHWp8X0CEIC",
-    "name": "SPFL",
-    "summary": "SPFL combines sequential training across clients with parallel aggregation to reduce sensitivity to client order. It aligns predictions from local and global models to help retain knowledge from earlier updates.",
-    "tags": [
-      "Federated learning",
-      "Domain shift"
-    ]
+    "area": "domain-adaptation",
+    "status": "published",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "Overall framework, semantic restructuring and invariance quantification."
+    }
   },
   {
     "id": "tta-feddg",
@@ -442,6 +457,117 @@
     "tags": [
       "Federated learning",
       "Test-time adaptation"
-    ]
+    ],
+    "area": "federated-learning",
+    "status": "published",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "FedSPL for test-time federated generalization with feature mixing and teacher-student pseudo-label selection."
+    }
+  },
+  {
+    "id": "precipitation",
+    "year": 2026,
+    "venue": "arXiv",
+    "title": "Diffusion Precipitation Generation with Medium-range Weather Forecasting",
+    "authors": [
+      "Guowen Li",
+      "Yang Liu",
+      "Mengxuan Chen",
+      "Jiashun Cheng",
+      "Haoyuan Liang",
+      "Shilei Cao",
+      "Yujie Wang",
+      "Juepeng Zheng",
+      "Fang Wang",
+      "Yerong Feng",
+      "Meng Jin",
+      "Hong Cheng",
+      "Yutong Lu",
+      "Haohuan Fu"
+    ],
+    "url": "https://arxiv.org/abs/2610.12976",
+    "pdf": "https://arxiv.org/pdf/2610.12976",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:roLk4NBRz8UC",
+    "name": "Diffusion for precipitation",
+    "summary": "A diffusion model uses atmospheric forecasts to generate daily rainfall maps. It learns from satellite and rain gauge estimates while the underlying weather forecasting model stays fixed.",
+    "tags": [
+      "Precipitation",
+      "Diffusion",
+      "Medium range"
+    ],
+    "area": "weather",
+    "status": "preprint",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "Atmospheric states from a weather forecast guide denoising for daily precipitation."
+    }
+  },
+  {
+    "id": "extremephysbench",
+    "year": 2026,
+    "venue": "arXiv",
+    "title": "ExtremePhysBench: Do AI Weather Models Capture the Physical Structure of Extreme Weather Events?",
+    "authors": [
+      "Yujie Wang",
+      "Yang Liu",
+      "Guowen Li",
+      "Haoyuan Liang",
+      "Shilei Cao",
+      "Zhaocheng Yang",
+      "Junqi Hu",
+      "Juepeng Zheng",
+      "Hong Cheng",
+      "Yutong Lu",
+      "Haohuan Fu"
+    ],
+    "url": "https://arxiv.org/abs/2611.35005",
+    "pdf": "https://arxiv.org/pdf/2611.35005",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:UebtZRa9Y70C",
+    "name": "ExtremePhysBench",
+    "summary": "ExtremePhysBench tests whether forecasts preserve the physical relationships among wind, temperature and moisture during 820 extreme weather events. Its 25 diagnostics reveal differences that conventional error scores can miss.",
+    "tags": [
+      "Extreme weather",
+      "Model evaluation",
+      "Atmospheric physics"
+    ],
+    "area": "weather",
+    "status": "preprint",
+    "figure": {
+      "label": "Figure 1",
+      "alt": "Event selection and diagnostic workflow for checking the physical structure of weather extremes."
+    }
+  },
+  {
+    "id": "seasonrainbench",
+    "year": 2026,
+    "venue": "arXiv",
+    "title": "SeasonRainBench: Global Seasonal Precipitation Forecasting from Simulated Worlds to the Real Earth",
+    "authors": [
+      "Qiuyan Sun",
+      "Mengxuan Chen",
+      "Haoyuan Liang",
+      "Guowen Li",
+      "Zhen Huang",
+      "Jianhao Lin",
+      "Juepeng Zheng",
+      "Haohuan Fu"
+    ],
+    "url": "https://arxiv.org/abs/2611.22281",
+    "pdf": "https://arxiv.org/pdf/2611.22281",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:Se3iqnhoufwC",
+    "name": "SeasonRainBench",
+    "summary": "SeasonRainBench pairs global rainfall observations and operational forecasts with simulations from 52 climate models. Sim2Earth learns from those simulations before adapting to observations for forecasts one to five months ahead.",
+    "tags": [
+      "Seasonal prediction",
+      "Precipitation",
+      "Transfer learning"
+    ],
+    "area": "weather",
+    "status": "preprint",
+    "figure": {
+      "label": "Figure 2",
+      "alt": "Sim2Earth forecast pathway, training stages, and modules for aligning simulated and observed conditions."
+    }
   }
 ]

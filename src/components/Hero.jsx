@@ -26,7 +26,7 @@ export default function Hero() {
         <div className="meta-description">
           {hero.descriptions.map((item) => {
             const Icon = descriptionIcons[item.icon];
-            return <div className="meta-description-row" key={item.text}>{Icon && <Icon aria-hidden="true" />}<span>{item.text}</span></div>;
+            return <div className="meta-description-row" data-kind={item.icon} key={item.text}>{Icon && <Icon aria-hidden="true" />}<span>{item.text}</span></div>;
           })}
         </div>
         <a className="address" href={hero.socialLinks[0].url}>{hero.socialLinks[0].url.slice(7)}</a>

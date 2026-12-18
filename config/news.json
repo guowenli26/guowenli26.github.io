@@ -1,88 +1,76 @@
 [
   {
     "date": "2026.12",
-    "segments": [
-      {
-        "text": "Our paper "
-      },
-      {
-        "text": "ScaleCast",
-        "href": "https://arxiv.org/abs/2610.12401"
-      },
-      {
-        "text": " was accepted at ICLR 2027."
-      }
+    "venue": "ICLR 2027",
+    "papers": [
+      "scalecast",
+      "grep-lora"
     ]
   },
   {
-    "date": "2026.11",
-    "segments": [
-      {
-        "text": "We released "
-      },
-      {
-        "text": "ExtremePhysBench",
-        "href": "https://arxiv.org/abs/2611.35005"
-      },
-      {
-        "text": " and "
-      },
-      {
-        "text": "SeasonRainBench",
-        "href": "https://arxiv.org/abs/2611.22281"
-      },
-      {
-        "text": " on arXiv."
-      }
+    "date": "2026.12",
+    "venue": "KDD 2027",
+    "papers": [
+      "agcd"
     ]
   },
   {
-    "date": "2026.10",
-    "segments": [
-      {
-        "text": "Our preprint on "
-      },
-      {
-        "text": "diffusion for precipitation forecasting",
-        "href": "https://arxiv.org/abs/2610.12976"
-      },
-      {
-        "text": " is on arXiv."
-      }
+    "date": "2026",
+    "venue": "ICML 2026",
+    "papers": [
+      "uniflow"
     ]
   },
   {
-    "date": "2026.09",
-    "segments": [
-      {
-        "text": "I started my PhD at "
-      },
-      {
-        "text": "Tsinghua University",
-        "href": "https://www.tsinghua.edu.cn/en/"
-      },
-      {
-        "text": "."
-      }
+    "date": "2026",
+    "venue": "CVPR 2026",
+    "papers": [
+      "crossearth-gate"
     ]
   },
   {
-    "date": "2026.04",
-    "segments": [
-      {
-        "text": "TianQuan-S2S",
-        "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad15848baa3932c0d2deabf0e11d1dcd-Abstract-Conference.html"
-      },
-      {
-        "text": " and "
-      },
-      {
-        "text": "WeatherPEFT",
-        "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4e6219cc3913fd508dbd7f3f6d90cd4e-Abstract-Conference.html"
-      },
-      {
-        "text": " appeared at ICLR 2026."
-      }
+    "date": "2026",
+    "venue": "ICLR 2026",
+    "papers": [
+      "tianquan-s2s",
+      "weatherpeft"
+    ]
+  },
+  {
+    "date": "2026",
+    "venue": "IEEE TNNLS",
+    "papers": [
+      "egca"
+    ]
+  },
+  {
+    "date": "2025",
+    "venue": "NeurIPS 2025",
+    "papers": [
+      "seasonbench-ea",
+      "difflig",
+      "spfl"
+    ]
+  },
+  {
+    "date": "2025",
+    "venue": "ACM MM 2025",
+    "papers": [
+      "qsi"
+    ]
+  },
+  {
+    "date": "2025",
+    "venue": "CVPR 2025",
+    "papers": [
+      "adu"
+    ]
+  },
+  {
+    "date": "2025",
+    "venue": "AAAI 2025",
+    "papers": [
+      "tta-feddg"
     ]
   }
 ]

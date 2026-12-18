@@ -2,6 +2,8 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync, existsSync} from 'node:fs'
 import {bibtex} from '../src/utils/bibtex.js'
+import {areas,byArea,groupsFor,categoryFor} from '../src/utils/publicationGroups.js'
+
 const config = name => JSON.parse(readFileSync('config/'+name+'.json','utf8'))
 test('Every publication links to its figure, primary source, PDF and distinct citation',()=>{
   const papers = config('publications')
@@ -21,4 +23,29 @@ test('Local portrait, CV and project images are available',()=>{
   assert(existsSync('src/assets/guowen-li.jpg'))
   assert(readFileSync('public/Guowen-Li-CV.pdf').subarray(0,4).toString()==='%PDF')
   for (const p of config('projects')) assert(existsSync('src/assets/projects/'+p.id+'.png'))
+})
+
+test('Each work is counted once in a research area and publication group',()=>{
+  const papers = config('publications')
+  const grouped = areas.slice(1).flatMap(a=>groupsFor(papers,a.id).flatMap(g=>g.items))
+  assert.equal(new Set(papers.map(p=>p.id)).size,papers.length)
+  assert.deepEqual(grouped.map(p=>p.id).sort(),papers.map(p=>p.id).sort())
+  assert.equal(byArea(papers,'all').length,papers.length)
+  assert.equal(categoryFor({status:'accepted',authors:['X','Guowen Li'],equal:['X','Guowen Li']}),'first')
+  assert.equal(categoryFor({status:'preprint',authors:['Guowen Li']}),'preprint')
+  for(const p of papers){
+    assert(['accepted','published','preprint'].includes(p.status))
+    assert.equal(p.venue==='arXiv',categoryFor(p)==='preprint')
+    assert(p.figure.alt && p.figure.label)
+  }
+})
+test('News links only to accepted and published work at the matching venue',()=>{
+  const papers = config('publications')
+  const announcements=config('news')
+  for(const item of announcements) for(const id of item.papers){
+    const p=papers.find(x=>x.id===id)
+    assert(p && p.status!=='preprint' && item.venue.startsWith(p.venue))
+  }
+  assert.deepEqual(announcements.flatMap(i=>i.papers).sort(),
+    papers.filter(p=>p.status!=='preprint').map(p=>p.id).sort())
 })
