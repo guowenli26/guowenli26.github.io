@@ -9,17 +9,31 @@
         "strong": true
       },
       {
-        "text": " (李国文), a PhD student in Computer Science and Technology at "
+        "text": " (李国文). I’m based in Shenzhen and pursuing a PhD in Computer Science and Technology at "
       },
       {
         "text": "Tsinghua University",
         "strong": true
       },
       {
-        "text": ". I’m based in Shenzhen and work primarily on "
+        "text": " under the supervision of "
       },
       {
-        "text": "machine learning for weather and climate",
+        "text": "Prof. Haohuan Fu",
+        "strong": true
+      },
+      {
+        "text": ". I earned my master’s degree in Artificial Intelligence at "
+      },
+      {
+        "text": "Sun Yat-sen University",
+        "strong": true
+      },
+      {
+        "text": ", where I was advised by "
+      },
+      {
+        "text": "Prof. Juepeng Zheng",
         "strong": true
       },
       {
@@ -28,28 +42,11 @@
     ],
     [
       {
-        "text": "I study how global forecasts can improve local predictions of wind and rainfall. My work spans "
-      },
-      {
-        "text": "regional weather prediction",
+        "text": "AI for Weather",
         "strong": true
       },
       {
-        "text": ", diffusion models for "
-      },
-      {
-        "text": "precipitation",
-        "strong": true
-      },
-      {
-        "text": ", and "
-      },
-      {
-        "text": "subseasonal forecasting",
-        "strong": true
-      },
-      {
-        "text": ". I also work on federated learning and domain adaptation."
+        "text": " has been the focus of both my master’s and PhD research. I study how global forecasts can improve local predictions of wind and rainfall. My work also covers diffusion models for precipitation and subseasonal forecasting. Beyond weather, I’ve explored federated learning and domain adaptation."
       }
     ]
   ],
