@@ -1,0 +1,447 @@
+[
+  {
+    "id": "scalecast",
+    "year": 2027,
+    "venue": "ICLR",
+    "title": "Learning Kilometer-Scale Weather Prediction with Global-Regional Alignment",
+    "authors": [
+      "Guowen Li",
+      "Yang Liu",
+      "Yujie Wang",
+      "Qiuyan Sun",
+      "Haoyuan Liang",
+      "Juepeng Zheng",
+      "Hong Cheng",
+      "Haohuan Fu"
+    ],
+    "url": "https://arxiv.org/abs/2610.12401",
+    "pdf": "https://arxiv.org/pdf/2610.12401",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:LkGwnXOMwfcC",
+    "name": "ScaleCast",
+    "summary": "ScaleCast aligns global weather forecasts with local conditions on a kilometer-scale grid. A single regional model can use forecasts from Pangu-Weather, GraphCast or ECMWF HRES without retraining for each system.",
+    "tags": [
+      "Regional forecasting",
+      "Global models",
+      "Spatial alignment"
+    ],
+    "equal": [
+      "Guowen Li",
+      "Yang Liu"
+    ]
+  },
+  {
+    "id": "precipitation",
+    "year": 2026,
+    "venue": "arXiv",
+    "title": "Diffusion Precipitation Generation with Medium-range Weather Forecasting",
+    "authors": [
+      "Guowen Li",
+      "Yang Liu",
+      "Mengxuan Chen",
+      "Jiashun Cheng",
+      "Haoyuan Liang",
+      "Shilei Cao",
+      "Yujie Wang",
+      "Juepeng Zheng",
+      "Fang Wang",
+      "Yerong Feng",
+      "Meng Jin",
+      "Hong Cheng",
+      "Yutong Lu",
+      "Haohuan Fu"
+    ],
+    "url": "https://arxiv.org/abs/2610.12976",
+    "pdf": "https://arxiv.org/pdf/2610.12976",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:roLk4NBRz8UC",
+    "name": "Diffusion for precipitation",
+    "summary": "A diffusion model uses atmospheric forecasts to generate daily rainfall maps. It learns from satellite and rain gauge estimates while the underlying weather forecasting model stays fixed.",
+    "tags": [
+      "Precipitation",
+      "Diffusion",
+      "Medium range"
+    ]
+  },
+  {
+    "id": "tianquan-s2s",
+    "year": 2026,
+    "venue": "ICLR",
+    "title": "TianQuan-S2S: A Subseasonal-to-Seasonal Global Weather Model via Incorporate Climatology State",
+    "authors": [
+      "Guowen Li",
+      "Xintong Liu",
+      "Yang Liu",
+      "Mengxuan Chen",
+      "Shilei Cao",
+      "Xuehe Wang",
+      "Juepeng Zheng",
+      "Jinxiao Zhang",
+      "Haoyuan Liang",
+      "Lixian Zhang",
+      "Jiuke Wang",
+      "Meng Jin",
+      "Hong Cheng",
+      "Haohuan Fu"
+    ],
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad15848baa3932c0d2deabf0e11d1dcd-Abstract-Conference.html",
+    "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ad15848baa3932c0d2deabf0e11d1dcd-Paper-Conference.pdf",
+    "code": "https://github.com/zhangminglang42/TianQuan",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:YsMSGLbcyi4C",
+    "name": "TianQuan-S2S",
+    "summary": "TianQuan-S2S combines current weather conditions with long-term climate averages to forecast daily weather up to 45 days ahead. Its Transformer models uncertainty to capture variability over longer lead times.",
+    "tags": [
+      "S2S forecasting",
+      "Climatology",
+      "Ensembles"
+    ]
+  },
+  {
+    "id": "extremephysbench",
+    "year": 2026,
+    "venue": "arXiv",
+    "title": "ExtremePhysBench: Do AI Weather Models Capture the Physical Structure of Extreme Weather Events?",
+    "authors": [
+      "Yujie Wang",
+      "Yang Liu",
+      "Guowen Li",
+      "Haoyuan Liang",
+      "Shilei Cao",
+      "Zhaocheng Yang",
+      "Junqi Hu",
+      "Juepeng Zheng",
+      "Hong Cheng",
+      "Yutong Lu",
+      "Haohuan Fu"
+    ],
+    "url": "https://arxiv.org/abs/2611.35005",
+    "pdf": "https://arxiv.org/pdf/2611.35005",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:UebtZRa9Y70C",
+    "name": "ExtremePhysBench",
+    "summary": "ExtremePhysBench tests whether forecasts preserve the physical relationships among wind, temperature and moisture during 820 extreme weather events. Its 25 diagnostics reveal differences that conventional error scores can miss.",
+    "tags": [
+      "Extreme weather",
+      "Model evaluation",
+      "Atmospheric physics"
+    ]
+  },
+  {
+    "id": "seasonrainbench",
+    "year": 2026,
+    "venue": "arXiv",
+    "title": "SeasonRainBench: Global Seasonal Precipitation Forecasting from Simulated Worlds to the Real Earth",
+    "authors": [
+      "Qiuyan Sun",
+      "Mengxuan Chen",
+      "Haoyuan Liang",
+      "Guowen Li",
+      "Zhen Huang",
+      "Jianhao Lin",
+      "Juepeng Zheng",
+      "Haohuan Fu"
+    ],
+    "url": "https://arxiv.org/abs/2611.22281",
+    "pdf": "https://arxiv.org/pdf/2611.22281",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:Se3iqnhoufwC",
+    "name": "SeasonRainBench",
+    "summary": "SeasonRainBench pairs global rainfall observations and operational forecasts with simulations from 52 climate models. Sim2Earth learns from those simulations before adapting to observations for forecasts one to five months ahead.",
+    "tags": [
+      "Seasonal prediction",
+      "Precipitation",
+      "Transfer learning"
+    ]
+  },
+  {
+    "id": "agcd",
+    "year": 2026,
+    "venue": "arXiv",
+    "title": "AGCD: Agent-Guided Cross-Modal Decoding for Weather Forecasting",
+    "authors": [
+      "Jing Wu",
+      "Yang Liu",
+      "Lin Zhang",
+      "Junbo Zeng",
+      "Jiabin Wang",
+      "Zi Ye",
+      "Guowen Li",
+      "Shilei Cao",
+      "Jiashun Cheng",
+      "Fang Wang",
+      "Meng Jin",
+      "Yerong Feng",
+      "Hong Cheng",
+      "Yutong Lu",
+      "Haohuan Fu",
+      "Juepeng Zheng"
+    ],
+    "url": "https://arxiv.org/abs/2603.15260",
+    "pdf": "https://arxiv.org/pdf/2603.15260",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:_FxGoFyzp5QC",
+    "name": "AGCD",
+    "summary": "AGCD uses multimodal language models to describe evolving weather patterns. A cross-modal decoder feeds these descriptions into a forecaster to guide successive prediction steps.",
+    "tags": [
+      "Weather forecasting",
+      "Multimodal learning",
+      "Language models"
+    ]
+  },
+  {
+    "id": "weatherpeft",
+    "year": 2026,
+    "venue": "ICLR",
+    "title": "Task-Adaptive Parameter-Efficient Fine-Tuning for Weather Foundation Models",
+    "authors": [
+      "Shilei Cao",
+      "Hehai Lin",
+      "Jiashun Cheng",
+      "Yang Liu",
+      "Guowen Li",
+      "Xuehe Wang",
+      "Juepeng Zheng",
+      "Haoyuan Liang",
+      "Meng Jin",
+      "Chengwei Qin",
+      "Hong Cheng",
+      "Haohuan Fu"
+    ],
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4e6219cc3913fd508dbd7f3f6d90cd4e-Abstract-Conference.html",
+    "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4e6219cc3913fd508dbd7f3f6d90cd4e-Paper-Conference.pdf",
+    "code": "https://github.com/ShileiCao/WeatherPEFT",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:zYLM7Y9cAGgC",
+    "name": "WeatherPEFT",
+    "summary": "WeatherPEFT adapts weather foundation models to tasks with different variables, resolutions and coverage. It uses task-specific prompts and Fisher information to select which parameters to update.",
+    "tags": [
+      "Weather models",
+      "Fine-tuning"
+    ]
+  },
+  {
+    "id": "uniflow",
+    "year": 2026,
+    "venue": "ICML",
+    "title": "UniFLoW: Universal Multi-Modal Federated LoRA Fine-Tuning Framework with Analytical Aggregation",
+    "authors": [
+      "Haoyuan Liang",
+      "Zhiyu Ye",
+      "Jielong Tang",
+      "Yang Yang",
+      "Shilei Cao",
+      "Guowen Li",
+      "Fei Hu",
+      "Zhiwei Zhang",
+      "Haohuan Fu",
+      "Juepeng Zheng"
+    ],
+    "url": "https://proceedings.mlr.press/v306/liang26ab.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liang26ab/liang26ab.pdf",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:ufrVoPGSRksC",
+    "name": "UniFLoW",
+    "summary": "UniFLoW lets clients train a shared model using local text, images or speech. An analytical aggregation rule combines low-rank updates across clients while accounting for their different input modalities.",
+    "tags": [
+      "Federated learning",
+      "Multimodal learning",
+      "LoRA"
+    ]
+  },
+  {
+    "id": "crossearth-gate",
+    "year": 2026,
+    "venue": "CVPR",
+    "title": "CrossEarth-Gate: Fisher-Guided Adaptive Tuning Engine for Efficient Adaptation of Cross-Domain Remote Sensing Semantic Segmentation",
+    "authors": [
+      "Shilei Cao",
+      "Ziyang Gong",
+      "Hehai Lin",
+      "Yang Liu",
+      "Jiashun Cheng",
+      "Xiaoxing Hu",
+      "Haoyuan Liang",
+      "Guowen Li",
+      "Chengwei Qin",
+      "Hong Cheng",
+      "Xue Yang",
+      "Juepeng Zheng",
+      "Haohuan Fu"
+    ],
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Cao_CrossEarth-Gate_Fisher-Guided_Adaptive_Tuning_Engine_for_Efficient_Adaptation_of_Cross-Domain_CVPR_2026_paper.html",
+    "pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_CrossEarth-Gate_Fisher-Guided_Adaptive_Tuning_Engine_for_Efficient_Adaptation_of_Cross-Domain_CVPR_2026_paper.pdf",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:Tyk-4Ss8FVUC",
+    "name": "CrossEarth-Gate",
+    "summary": "CrossEarth-Gate adapts remote sensing segmentation models to changes in imagery and land cover. It uses Fisher information to decide where to activate spatial, semantic and frequency modules.",
+    "tags": [
+      "Remote sensing",
+      "Segmentation",
+      "Domain adaptation"
+    ]
+  },
+  {
+    "id": "egca",
+    "year": 2026,
+    "venue": "IEEE TNNLS",
+    "title": "Evidential Graph Contrastive Alignment for Source-Free Blending-Target Domain Adaptation",
+    "authors": [
+      "Juepeng Zheng",
+      "Guowen Li",
+      "Yibin Wen",
+      "Jinxiao Zhang",
+      "Runmin Dong",
+      "Haohuan Fu"
+    ],
+    "pdf": "https://rssysu.github.io/assets/paper/egca.pdf",
+    "url": "https://doi.org/10.1109/TNNLS.2025.3603224",
+    "doi": "10.1109/tnnls.2025.3603224",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:2osOgNQ5qMEC",
+    "name": "EGCA",
+    "summary": "EGCA adapts a classifier to data from several unlabeled domains without accessing the original training data. It estimates uncertainty in predicted labels and uses a graph to align examples of the same class across domains.",
+    "tags": [
+      "Domain adaptation",
+      "Contrastive learning",
+      "Uncertainty"
+    ]
+  },
+  {
+    "id": "seasonbench-ea",
+    "year": 2025,
+    "venue": "NeurIPS",
+    "title": "SeasonBench-EA: A Multi-Source Benchmark for Seasonal Prediction and Numerical Model Post-Processing in East Asia",
+    "authors": [
+      "Mengxuan Chen",
+      "Guowen Li",
+      "Ziheng Zou",
+      "Fang Wang",
+      "Jinxiao Zhang",
+      "Runmin Dong",
+      "Juepeng Zheng",
+      "Haohuan Fu"
+    ],
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/dabdd0930e28cbda8da623129f6971b8-Abstract-Datasets_and_Benchmarks_Track.html",
+    "pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/dabdd0930e28cbda8da623129f6971b8-Paper-Datasets_and_Benchmarks_Track.pdf",
+    "code": "https://github.com/SauryChen/SeasonBench-EA",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:IjCSPb-OGe4C",
+    "name": "SeasonBench-EA",
+    "summary": "SeasonBench-EA brings together ERA5 reanalysis and seasonal ensembles from multiple forecasting centers. It evaluates direct prediction and statistical correction of numerical forecasts, with a focus on East Asian summer monsoon rainfall.",
+    "tags": [
+      "Seasonal prediction",
+      "East Asia",
+      "Monsoon rainfall"
+    ]
+  },
+  {
+    "id": "difflig",
+    "year": 2025,
+    "venue": "NeurIPS",
+    "title": "DiffLiG: Diffusion-enhanced Liquid Graph with Attention Propagation for Grid-to-Station Precipitation Correction",
+    "authors": [
+      "Yuxiang Li",
+      "Yang Zhang",
+      "Guowen Li",
+      "Mengxuan Chen",
+      "Meng Jin",
+      "Fang Wang",
+      "Haohuan Fu",
+      "Juepeng Zheng"
+    ],
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/db7c4a8a0c1bf8b405f21c783bbf9eae-Abstract-Conference.html",
+    "pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/db7c4a8a0c1bf8b405f21c783bbf9eae-Paper-Conference.pdf",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:qjMakFHDy7sC",
+    "name": "DiffLiG",
+    "summary": "DiffLiG corrects gridded rainfall forecasts for individual weather stations. A graph learns which stations influence one another, and a diffusion model refines the ensemble to retain local variability.",
+    "tags": [
+      "Precipitation",
+      "Graph networks",
+      "Bias correction"
+    ]
+  },
+  {
+    "id": "adu",
+    "year": 2025,
+    "venue": "CVPR",
+    "title": "ADU: Adaptive Detection of Unknown Categories in Black-Box Domain Adaptation",
+    "authors": [
+      "Yushan Lai",
+      "Guowen Li",
+      "Haoyuan Liang",
+      "Juepeng Zheng",
+      "Zhiyu Ye"
+    ],
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Lai_ADU_Adaptive_Detection_of_Unknown_Categories_in_Black-Box_Domain_Adaptation_CVPR_2025_paper.html",
+    "pdf": "https://openaccess.thecvf.com/content/CVPR2025/papers/Lai_ADU_Adaptive_Detection_of_Unknown_Categories_in_Black-Box_Domain_Adaptation_CVPR_2025_paper.pdf",
+    "doi": "10.1109/cvpr52734.2025.02848",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:u-x6o8ySG0sC",
+    "name": "ADU",
+    "summary": "ADU identifies unfamiliar classes using only the predictions of a black-box model. It gives more weight to reliable predictions and adjusts the detection threshold as the mix of classes changes.",
+    "tags": [
+      "Domain adaptation",
+      "Open-set recognition"
+    ]
+  },
+  {
+    "id": "qsi",
+    "year": 2025,
+    "venue": "ACM MM",
+    "title": "Quantifying Samples with Invariance for Source-Free Class Incremental Domain Adaptation",
+    "authors": [
+      "Zhiyu Ye",
+      "Guowen Li",
+      "Haoyuan Liang",
+      "Zixi Wang",
+      "Shilei Cao",
+      "Yushan Lai",
+      "Juepeng Zheng"
+    ],
+    "pdf": "https://rssysu.github.io/assets/paper/qsi.pdf",
+    "url": "https://doi.org/10.1145/3746027.3755053",
+    "doi": "10.1145/3746027.3755053",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:9yKSN-GCB0IC",
+    "name": "Quantifying samples with invariance",
+    "summary": "QSI studies how a classifier can learn new classes as the data distribution changes, without access to its original training data. It estimates which examples remain reliable across domains and prioritizes them during adaptation.",
+    "tags": [
+      "Continual learning",
+      "Domain adaptation"
+    ]
+  },
+  {
+    "id": "spfl",
+    "year": 2025,
+    "venue": "NeurIPS",
+    "title": "SPFL: Sequential updates with Parallel aggregation for Enhanced Federated Learning under Category and Domain Shifts",
+    "authors": [
+      "Haoyuan Liang",
+      "Shilei Cao",
+      "Guowen Li",
+      "Zhiyu Ye",
+      "Haohuan Fu",
+      "Juepeng Zheng"
+    ],
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d18d944ad8c7e8f9c80dc1a8754f00d6-Abstract-Conference.html",
+    "pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d18d944ad8c7e8f9c80dc1a8754f00d6-Paper-Conference.pdf",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:UeHWp8X0CEIC",
+    "name": "SPFL",
+    "summary": "SPFL combines sequential training across clients with parallel aggregation to reduce sensitivity to client order. It aligns predictions from local and global models to help retain knowledge from earlier updates.",
+    "tags": [
+      "Federated learning",
+      "Domain shift"
+    ]
+  },
+  {
+    "id": "tta-feddg",
+    "year": 2025,
+    "venue": "AAAI",
+    "title": "TTA-FedDG: Leveraging Test-Time Adaptation to Address Federated Domain Generalization",
+    "authors": [
+      "Haoyuan Liang",
+      "Xinyu Zhang",
+      "Shilei Cao",
+      "Guowen Li",
+      "Juepeng Zheng"
+    ],
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/34053",
+    "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/34053/36208",
+    "doi": "10.1609/aaai.v39i18.34053",
+    "profile_entry": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xLf7K7wAAAAJ&citation_for_view=xLf7K7wAAAAJ:u5HHmVD_uO8C",
+    "name": "TTA-FedDG",
+    "summary": "TTA-FedDG studies how a federated model can adapt to a new client at test time. FedSPL mixes features during local training, then uses a teacher model to select reliable labels for adaptation.",
+    "tags": [
+      "Federated learning",
+      "Test-time adaptation"
+    ]
+  }
+]

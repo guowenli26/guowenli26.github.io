@@ -1,0 +1,18 @@
+[
+  {
+    "id": "tianquan",
+    "title": "TianQuan-S2S",
+    "meta": "Subseasonal forecasting",
+    "text": "See how current weather and long-term climatology inform global forecasts of daily conditions up to 45 days ahead.",
+    "url": "https://github.com/zhangminglang42/TianQuan",
+    "label": "Project materials"
+  },
+  {
+    "id": "unipdiff",
+    "title": "UniPDiff",
+    "meta": "Precipitation",
+    "text": "Train a diffusion model with ERA5 atmospheric fields and IMERG rainfall estimates, and follow the denoising process step by step.",
+    "url": "https://github.com/zhangminglang42/UniPDiff",
+    "label": "Training code"
+  }
+]

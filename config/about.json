@@ -1,0 +1,53 @@
+{
+  "paragraphs": [
+    [
+      {
+        "text": "Hi, I’m "
+      },
+      {
+        "text": "Guowen Li",
+        "strong": true
+      },
+      {
+        "text": " (李国文), a PhD student in Computer Science and Technology at "
+      },
+      {
+        "text": "Tsinghua University",
+        "strong": true
+      },
+      {
+        "text": ". I work on "
+      },
+      {
+        "text": "machine learning for weather and climate",
+        "strong": true
+      },
+      {
+        "text": ", from kilometer-scale regional forecasts to predictions several weeks ahead."
+      }
+    ],
+    [
+      {
+        "text": "I study how global forecasts can help predict local wind and rainfall. My recent work explores how to align different weather grids, generate "
+      },
+      {
+        "text": "precipitation forecasts",
+        "strong": true
+      },
+      {
+        "text": " with diffusion models, and use climatology for "
+      },
+      {
+        "text": "subseasonal prediction",
+        "strong": true
+      },
+      {
+        "text": "."
+      }
+    ]
+  ],
+  "quote": {
+    "text": "How much local detail can we recover from a global weather forecast?",
+    "author": "A question behind ScaleCast"
+  }
+}

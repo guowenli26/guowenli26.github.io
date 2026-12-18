@@ -1,0 +1,46 @@
+{
+  "name": "Guowen Li",
+  "title": "PhD Student · Tsinghua University",
+  "descriptions": [
+    {
+      "icon": "university",
+      "text": "Computer Science and Technology"
+    },
+    {
+      "icon": "weather",
+      "text": "AI for Weather and Climate"
+    },
+    {
+      "icon": "place",
+      "text": "Beijing, China"
+    }
+  ],
+  "primaryLinks": [
+    {
+      "label": "Publications",
+      "url": "#publications"
+    },
+    {
+      "label": "Curriculum Vitae",
+      "url": "/Guowen-Li-CV.pdf",
+      "preview": "pdf"
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:lgw26@mails.tsinghua.edu.cn"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/zhangminglang42"
+    },
+    {
+      "label": "Google Scholar",
+      "icon": "scholar",
+      "url": "https://scholar.google.com/citations?user=xLf7K7wAAAAJ&hl=en"
+    }
+  ]
+}

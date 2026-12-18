@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Set the page palette before the stylesheet and React render the first frame.
+      {
+        let mode = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        try {
+          const saved = localStorage.getItem("guowenli-color-mode");
+          if (saved === "dark" || saved === "light") mode = saved;
+        } catch { /* Storage can be disabled in private browsing. */ }
+        document.documentElement.dataset.theme = mode;
+        document.documentElement.style.colorScheme = mode;
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/mark.svg" />
+    <link rel="canonical" href="https://guowenli26.github.io/" />
+    <meta property="og:title" content="Guowen Li | Tsinghua University" />
+    <meta property="og:description" content="Machine learning for weather and climate. Publications, research projects and education." />
+    <meta property="og:url" content="https://guowenli26.github.io/" />
+    <meta property="og:type" content="profile" />
+    <meta name="author" content="Guowen Li" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Guowen Li is a PhD student at Tsinghua University studying regional weather prediction, precipitation and subseasonal forecasting with machine learning." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://guowenli26.github.io/",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Guowen Li",
+          "alternateName": "李国文",
+          "affiliation": {"@type":"CollegeOrUniversity","name":"Tsinghua University"},
+          "alumniOf": [{"@type":"CollegeOrUniversity","name":"Sun Yat-sen University"},{"@type":"CollegeOrUniversity","name":"Jinan University"}],
+          "sameAs": ["https://scholar.google.com/citations?user=xLf7K7wAAAAJ", "https://github.com/zhangminglang42"]
+        }
+      }
+    </script>
+    <title>Guowen Li 李国文 | Tsinghua University</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><h1>Guowen Li 李国文</h1><p>PhD student in Computer Science and Technology at Tsinghua University.</p><a href="/Guowen-Li-CV.pdf">Curriculum vitae and publications</a> · <a href="https://scholar.google.com/citations?user=xLf7K7wAAAAJ">Google Scholar</a> · <a href="mailto:lgw26@mails.tsinghua.edu.cn">Email</a></noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
