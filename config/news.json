@@ -8,28 +8,28 @@
     ]
   },
   {
-    "date": "2026.12",
+    "date": "2026.11",
     "venue": "KDD 2027",
     "papers": [
       "agcd"
     ]
   },
   {
-    "date": "2026",
+    "date": "2026.04",
     "venue": "ICML 2026",
     "papers": [
       "uniflow"
     ]
   },
   {
-    "date": "2026",
+    "date": "2026.02",
     "venue": "CVPR 2026",
     "papers": [
       "crossearth-gate"
     ]
   },
   {
-    "date": "2026",
+    "date": "2026.01",
     "venue": "ICLR 2026",
     "papers": [
       "tianquan-s2s",
