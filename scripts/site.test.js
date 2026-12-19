@@ -49,3 +49,15 @@ test('News links only to accepted and published work at the matching venue',()=>
   assert.deepEqual(announcements.flatMap(i=>i.papers).sort(),
     papers.filter(p=>p.status!=='preprint').map(p=>p.id).sort())
 })
+
+test('Venue ratings follow publication status and reserve journal quartiles for TNNLS', async()=>{
+  const {venueRating}=await import('../src/utils/venueRatings.js')
+  for (const paper of config('publications')) {
+    const rating=venueRating(paper)
+    if (paper.status==='preprint') assert.equal(rating,null)
+    else if (paper.venue==='IEEE TNNLS') assert.deepEqual(rating,{ccf:'B',index:'SCIE',quartile:'Q1'})
+    else assert.deepEqual(rating,{ccf:'A'},paper.venue)
+  }
+  assert.equal(venueRating({venue:'ICLR',status:'preprint'}),null)
+  assert.equal(venueRating({venue:'Unknown',status:'published'}),null)
+})

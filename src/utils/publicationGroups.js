@@ -5,8 +5,8 @@ export const areas = [
   {id:'domain-adaptation', label:'Domain Adaptation'},
 ]
 export const categories = [
-  {id:'first', label:'First-author papers', filter:'First author · Accepted'},
-  {id:'coauthor', label:'Co-authored papers', filter:'Co-author · Accepted'},
+  {id:'first', label:'First-author papers', filter:'First author'},
+  {id:'coauthor', label:'Co-authored papers', filter:'Co-author'},
   {id:'preprint', label:'arXiv preprints', filter:'arXiv preprints'},
 ]
 export function categoryFor(p) {

@@ -185,7 +185,7 @@ textarea{width:100%;box-sizing:border-box}
 .pub-section-heading{margin:0 0 .46rem;font-size:.91rem;font-weight:650;display:flex;align-items:baseline;gap:.52rem;color:var(--theme-text-color)}
 .pub-section .publications-list{border-bottom:none;padding-bottom:0}
 .pub-section .figure-trigger{width:30%;aspect-ratio:1.67;padding:3px}
-.pub-section .venue-tag:not(.preprint,.ccf){background:var(--theme-text-color);color:var(--page-bg)}
+.pub-section .venue-tag:not(.preprint){background:var(--theme-text-color);color:var(--page-bg)}
 .preprint-role{font-size:.71rem;color:var(--page-muted)}
 #publications .publication-image{object-fit:contain}
 #publications .figure-trigger:hover img{transform:none}
