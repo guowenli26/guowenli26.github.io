@@ -60,6 +60,7 @@ a.news-ref:hover{color:var(--theme-text-color);text-decoration:underline}
 .figure-trigger:hover img{transform:scale(1.03)}
 .publication-title{font-weight:670;letter-spacing:-.012em;margin:5px 0 0}
 .publication-authors{font-style:normal;line-height:1.46;color:#525567;font-size:.796rem}
+:is(.publication-authors,.study-authors) strong{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
 .publication-authors sup,.study-authors sup{font-weight:700;line-height:0;color:var(--theme-text-color)}
 .venue-tag{background:#767eb0;font-weight:620}
 .venue-tag.preprint{background:#747984}
