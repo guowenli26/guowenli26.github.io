@@ -19,6 +19,7 @@ The publication list and the enlarged previews use the same figures. Follow the 
 | [Quantifying samples with invariance](https://doi.org/10.1145/3746027.3755053) | Overall framework, semantic restructuring and invariance quantification. | [Figure 2](https://rssysu.github.io/assets/paper/qsi.pdf#page=4) |
 | [TTA-FedDG](https://ojs.aaai.org/index.php/AAAI/article/view/34053) | FedSPL for test-time federated generalization with feature mixing and teacher-student pseudo-label selection. | [Figure 2](https://ojs.aaai.org/index.php/AAAI/article/download/34053/36208#page=3) |
 | [Diffusion for precipitation](https://arxiv.org/abs/2610.12976) | Atmospheric states from a weather forecast guide denoising for daily precipitation. | [Figure 2](https://arxiv.org/html/2610.12976v1/framework.png) |
+| [Coding2Anything](https://arxiv.org/abs/2612.11844) | Code generation, execution and revision across seven application domains. | [Figure 2](https://arxiv.org/html/2612.11844v2/fig02_code2anything_overview_newlayout.png) |
 | [ExtremePhysBench](https://arxiv.org/abs/2611.35005) | Event selection and diagnostic workflow for checking the physical structure of weather extremes. | [Figure 1](https://arxiv.org/html/2611.35005v1/Figure1_v5.png) |
 | [SeasonRainBench](https://arxiv.org/abs/2611.22281) | Sim2Earth forecast pathway, training stages, and modules for aligning simulated and observed conditions. | [Figure 2](https://arxiv.org/pdf/2611.22281v2#page=5) |
 

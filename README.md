@@ -5,7 +5,7 @@
 ## Editing the site
 
 - Update the bio, profile, education, news and projects in the matching JSON files under `config/`. The awards section stays hidden until enabled with at least one entry.
-- Keep one entry per paper in `config/publications.json`. Assign one primary `area` from `weather`, `federated-learning` or `domain-adaptation`. Use `status` = `preprint`, `accepted` or `published`. When a preprint is accepted, update its existing entry with its venue and year. The site groups accepted and published work by author order and the optional `equal` list of joint first authors.
+- Keep one entry per paper in `config/publications.json`. Assign one primary `area` from `weather`, `federated-learning` or `domain-adaptation`. Use `other` for work outside those three filters. It appears under ALL and the appropriate publication group. Use `status` = `preprint`, `accepted` or `published`. When a preprint is accepted, update its existing entry with its venue and year. The site groups accepted and published work by author order and the optional `equal` list of joint first authors.
 - Add each acceptance once to `config/news.json` by paper ID. Group papers at the same venue in a single announcement. The newest announcements appear first.
 - Use a framework or workflow diagram in `src/assets/publications/<id>.png`. Include the figure number and description in `figure.label` and `figure.alt` and record the source in [FIGURES.md](FIGURES.md). The build generates the thumbnails.
 - Replace `public/Guowen-Li-CV.pdf` to update the two-page CV. This PDF is maintained separately from the website.

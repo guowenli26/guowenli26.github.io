@@ -27,7 +27,10 @@ test('Local portrait, CV and project images are available',()=>{
 
 test('Each work is counted once in a research area and publication group',()=>{
   const papers = config('publications')
-  const grouped = areas.slice(1).flatMap(a=>groupsFor(papers,a.id).flatMap(g=>g.items))
+  const topicIds = [...areas.slice(1).map(a=>a.id), 'other']
+  const grouped = topicIds.flatMap(id=>groupsFor(papers,id).flatMap(g=>g.items))
+  const all = groupsFor(papers,'all').flatMap(g=>g.items)
+  assert.deepEqual(all.map(p=>p.id).sort(),papers.map(p=>p.id).sort())
   assert.equal(new Set(papers.map(p=>p.id)).size,papers.length)
   assert.deepEqual(grouped.map(p=>p.id).sort(),papers.map(p=>p.id).sort())
   assert.equal(byArea(papers,'all').length,papers.length)
