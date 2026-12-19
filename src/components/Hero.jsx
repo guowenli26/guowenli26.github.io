@@ -1,5 +1,6 @@
 import React, { lazy, Suspense, useState } from "react";
 import "../css/Hero.css";
+import VisitorMap from "./VisitorMap";
 import { FaGithub } from "react-icons/fa";
 import { FaGoogleScholar } from "react-icons/fa6";
 import { MdEmail } from "react-icons/md";
@@ -30,6 +31,7 @@ export default function Hero() {
           })}
         </div>
         <a className="address" href={hero.socialLinks[0].url}>{hero.socialLinks[0].url.slice(7)}</a>
+        <VisitorMap />
         <div className="meta-link">
           {hero.primaryLinks.map((link) => <a className="meta-linkitem" href={link.url} target={link.url.startsWith("#") ? undefined : "_blank"} rel="noreferrer" key={link.label}
             aria-haspopup={link.preview === "pdf" ? "dialog" : undefined}

@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '23 */3 * * *'
 
 permissions:
   contents: read
@@ -13,6 +15,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      publish: ${{ steps.visits.outputs.publish }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -21,14 +25,21 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - run: npm ci --ignore-scripts --no-audit --no-fund
-      - run: npm run lint
-      - run: npm run build
-      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+      - id: visits
+        run: node scripts/refresh-visits.js
+      - if: steps.visits.outputs.publish == 'true'
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - if: steps.visits.outputs.publish == 'true'
+        run: npm run lint
+      - if: steps.visits.outputs.publish == 'true'
+        run: SITE_COMMIT_DATE="$(git log -1 --format=%cI)" npm run build
+      - if: steps.visits.outputs.publish == 'true'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist
   deploy:
     needs: build
+    if: needs.build.outputs.publish == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write

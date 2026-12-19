@@ -1,4 +1,27 @@
 {
-  "enabled": false,
-  "items": []
+  "enabled": true,
+  "items": [
+    {
+      "title": "Outstanding Graduate",
+      "organization": "Sun Yat-sen University"
+    },
+    {
+      "title": "Outstanding Graduate",
+      "organization": "Jinan University"
+    },
+    {
+      "title": "Graduate Award for Achievement and Contribution",
+      "originalTitle": "“有作为、有贡献”毕业生",
+      "organization": "Jinan University"
+    },
+    {
+      "title": "Distinguished Undergraduate",
+      "originalTitle": "优异学生",
+      "organization": "Jinan University"
+    },
+    {
+      "title": "Xiaomi Scholarship, Special Prize",
+      "amount": "RMB 20,000"
+    }
+  ]
 }

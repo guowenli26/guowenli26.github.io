@@ -18,3 +18,9 @@ Use Node.js 24 and npm. Install with `npm ci --ignore-scripts`, start developmen
 ## Credits
 
 Adapted from [Anleeno Academic](https://github.com/Anleeno/anleeno-academic) by Shubo Xu, under the [MIT license](LICENSE). Personal content, photographs, CV, and research figures retain their respective rights. Font license files are included under `public/fonts`.
+
+## Visitor map
+
+The map counts page views from 19 December 2026 UTC. It uses a single [LibreCounter](https://github.com/alexfernandez/librecounter#api) image request per eligible page load. The browser sends the site origin, its usual network address and browser headers to LibreCounter, which estimates the country or region. The service makes aggregate reports public, including browser and device summaries. The site publishes only a total, ISO location counts and a timestamp. There are no individual IP addresses in the map data. Repeat visits count. Blockers and VPNs can affect counts and location estimates. The counter skips local previews, automated browsers, Do Not Track and Global Privacy Control.
+
+The Pages workflow checks for changes every three hours. It reuses the last snapshot if the service is unavailable. The date below the map tracks the last change in counts. The profile date tracks site edits. To refresh manually, run **Actions → Publish academic homepage → Run workflow**. [GitHub may pause scheduled runs](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) after 60 days without public repository activity. To test the real snapshot locally, run `node scripts/refresh-visits.js` before the build. The generated JSON stays out of Git. To disable collection, remove the counter image from `src/components/VisitorMap.jsx`.

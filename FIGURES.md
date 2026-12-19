@@ -26,3 +26,15 @@ The publication list and the enlarged previews use the same figures. Follow the 
 
 - [TianQuan-S2S · Architecture](https://github.com/zhangminglang42/TianQuan/blob/main/fig/framework.png)
 - [UniPDiff · Model architecture](https://github.com/zhangminglang42/UniPDiff)
+
+## University emblems
+
+* `tsinghua.svg` — [Tsinghua University, official seal](https://vi.tsinghua.edu.cn/gk/xxbz/xh.htm). The three purple vector paths come from page 5, plate A-1-01, of the university’s [Visual Identity manual](https://vi.tsinghua.edu.cn/download/VisualIdentity-cn.pdf#page=5). The seal reads “TSINGHUA UNIVERSITY” and “1911”. The manual specifies clear space of 2/15 of the diameter on all sides.
+* `sysu.png` — [Sun Yat-sen University, Guangzhou](https://www.sysu.edu.cn/xxg/zdjj1.htm), section 中山大学校徽. The [original transparent PNG](https://www.sysu.edu.cn/__local/C/8E/79/6236A91AEAFBB9F7F2C23A9F836_97F1F3B5_178FF.png) measures 229 × 229 pixels. The green seal depicts a bell tower and two trees, with the date 1924.
+* `jnu.svg` — [Jinan University, Guangzhou (暨南大学)](https://www.jnu.edu.cn/2927/list.htm). The first vector group in the university’s [official horizontal logo](https://www.jnu.edu.cn/_upload/tpl/00/f5/245/template245/images/home/logo2.svg) contains the stand-alone teal seal with “JINAN UNIVERSITY” and “1906”. The adjacent wordmark is omitted.
+
+All three seals were checked against their university sources. Keep the original proportions and colors. Each mark belongs to its respective institution.
+
+## Visitor map
+
+The coastline uses [Natural Earth](https://www.naturalearthdata.com/) land via [world-atlas 2.0.2](https://github.com/topojson/world-atlas) at 1:110m. See the [license](public/world-atlas-LICENSE.txt). The path, graticule and region markers share a Natural Earth 1 projection. Marker locations are representative points based on [country coordinates](https://developers.google.com/public-data/docs/canonical/countries_csv), with additional points for missing codes. They do not represent the coordinates of any individual.

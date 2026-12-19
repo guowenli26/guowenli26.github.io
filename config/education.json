@@ -5,19 +5,22 @@
       "institution": "Tsinghua University",
       "degree": "PhD student",
       "field": "Computer Science and Technology",
-      "period": "Sep 2026 – Jun 2030 (expected)"
+      "period": "Sep 2026 – Jun 2030 (expected)",
+      "logo": "/seals/tsinghua.svg"
     },
     {
       "institution": "Sun Yat-sen University",
       "degree": "Master’s degree",
       "field": "Artificial Intelligence",
-      "period": "Sep 2023 – Jun 2026"
+      "period": "Sep 2023 – Jun 2026",
+      "logo": "/seals/sysu.png"
     },
     {
       "institution": "Jinan University",
       "degree": "Bachelor’s degree",
       "field": "Software Engineering",
-      "period": "Sep 2019 – Jun 2023"
+      "period": "Sep 2019 – Jun 2023",
+      "logo": "/seals/jnu.svg"
     }
   ]
 }
